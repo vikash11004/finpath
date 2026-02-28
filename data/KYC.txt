@@ -1,0 +1,31 @@
+Product: Know Your Customer (KYC)
+
+Overview: Know Your Customer (KYC) is a mandatory verification process
+required by banks and other Regulated Entities (REs) as per RBI
+guidelines. It ensures verification of the customer’s identity, address,
+and financial details to prevent misuse of banking services for money
+laundering or illegal activities.
+
+Eligibility: - Mandatory for all individuals opening a bank account -
+Required for all joint account holders - Required for customers
+performing transactions above ₹50,000 (without account relationship) -
+Required for international money transfer transactions
+
+Documents Required: - Any one Officially Valid Document (Passport /
+Driving Licence / Aadhaar / Voter ID / NREGA Job Card / NPR Letter) -
+PAN Card or Form 60 - Recent photograph - Address proof (if current
+address differs from OVD, utility bill or deemed OVD may be submitted)
+
+Step-by-Step Process: 1. Submit Officially Valid Document (OVD) and
+PAN/Form 60 2. Provide photograph and personal details 3. Choose
+verification mode (Branch visit / Aadhaar OTP / Video KYC / Digital KYC)
+4. Bank verifies identity and address 5. Risk categorization is
+performed 6. Upon successful verification, KYC is marked as compliant
+
+Timeline: - Instant to 1 working day (digital KYC) - 1–3 working days
+(branch verification)
+
+Common Rejection Reasons: - Mismatch in identity details - Expired or
+invalid Officially Valid Document - PAN/Form 60 not provided - Failure
+in Aadhaar OTP or Video KYC authentication - Incomplete documentation -
+Suspicious or unverifiable information

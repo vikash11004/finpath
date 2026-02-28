@@ -1,0 +1,132 @@
+ENTRY_ID: RBI_BSBDA_001
+
+CATEGORY: Savings Account
+SUBCATEGORY: Basic Savings Bank Deposit Account (BSBDA)
+SOURCE_TYPE: RBI Master Direction
+APPLICABLE_TO: All Banks in India
+DOCUMENT_REFERENCE: RBI Circular dated August 22, 2012
+LAST_VERIFIED: As per provided RBI PDF
+
+1. PRODUCT NAME
+
+Basic Savings Bank Deposit Account (BSBDA)
+
+2. DEFINITION
+
+The Basic Savings Bank Deposit Account (BSBDA) is a savings account introduced by RBI to promote financial inclusion.
+
+All existing “No-Frills” accounts were converted into BSBDA as per RBI circular instructions.
+
+BSBDA is a normal banking service available to all customers.
+
+3. ELIGIBILITY
+
+Available to all individuals
+
+No age restriction imposed by banks
+
+No income restriction imposed by banks
+
+No minimum balance requirement
+
+Note: An individual can hold only one BSBDA per bank.
+
+If a customer opens a BSBDA, they cannot maintain another savings account in the same bank.
+
+4. ACCOUNT LIMITATIONS
+
+If a person holds a BSBDA:
+
+They cannot open another savings account in the same bank.
+
+If an existing savings account exists, it must be closed within 30 days.
+
+Term Deposit / Fixed Deposit / Recurring Deposit accounts are allowed in the same bank.
+
+5. KYC NORMS
+
+BSBDA is subject to:
+
+Prevention of Money Laundering (PML) Act
+
+RBI KYC / AML guidelines
+
+BSBDA may be opened using simplified KYC norms.
+
+If opened under simplified KYC, the account is treated as:
+
+“BSBDA – Small Account”
+
+6. CONDITIONS FOR BSBDA – SMALL ACCOUNT
+
+If classified as Small Account:
+
+Total annual credits must not exceed ₹1,00,000
+
+Maximum balance must not exceed ₹50,000
+
+Monthly withdrawals must not exceed ₹10,000
+
+Foreign remittances are not permitted
+
+Valid for 12 months (extendable for 12 more months upon proof of OVD application)
+
+Can be opened only in CBS-enabled branches
+
+7. MINIMUM FACILITIES PROVIDED FREE
+
+Banks must provide:
+
+Deposit and withdrawal of cash
+
+Credit through electronic payment channels
+
+Cheque deposit and collection
+
+ATM withdrawal facility
+
+Minimum four free withdrawals per month (ATM + branch + electronic modes)
+
+ATM Debit Card (no annual fee)
+
+Passbook (free of charge)
+
+Balance enquiry at ATM does NOT count as withdrawal.
+
+8. WITHDRAWAL RULES
+
+Minimum four free withdrawals per month must be provided.
+
+Banks may charge for additional withdrawals.
+
+Pricing must be transparent, reasonable, and non-discriminatory.
+
+9. CHEQUE BOOK FACILITY
+
+Cheque book is NOT part of mandatory minimum BSBDA facilities.
+
+Banks may:
+
+Provide it free (account remains BSBDA), OR
+
+Charge for it (account ceases to be BSBDA classification)
+
+10. INTEREST RATE
+
+Interest on BSBDA is governed by RBI’s deregulated savings bank interest rate guidelines.
+
+11. CONVERSION RULES
+
+Existing “No-Frills” accounts were converted into BSBDA from August 22, 2012.
+
+Normal savings accounts may be converted into BSBDA upon written request by customer.
+
+12. FINANCIAL INCLUSION PURPOSE
+
+BSBDA is part of RBI’s Financial Inclusion initiative.
+
+Objective:
+
+Provide basic banking services
+
+Increase access to formal banking system

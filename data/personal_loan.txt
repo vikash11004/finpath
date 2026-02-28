@@ -1,0 +1,73 @@
+Product: Personal Loan
+
+Overview:
+A personal loan is an unsecured credit product offered by banks and financial institutions that provides borrowers with a lump sum amount for personal use without requiring collateral. Personal loans can be used for a variety of purposes including medical emergencies, home renovation, wedding expenses, travel, debt consolidation, education, or any legitimate personal financial need. Since personal loans are unsecured, they typically carry higher interest rates compared to secured loans like home loans or car loans. The loan amount, tenure, and interest rate depend on the applicant's credit profile, income, employment stability, and the lender's policies. Personal loans are repaid through fixed monthly installments (EMIs) over a pre-agreed tenure.
+
+Eligibility Criteria:
+- Minimum age: 21 years at the time of application
+- Maximum age: 60 years at loan maturity (may vary by lender)
+- Salaried individuals: Minimum 1–2 years of total work experience with at least 6 months in current organization
+- Self-employed individuals: Minimum 2–3 years of business continuity with stable income
+- Minimum monthly income: Varies by lender (typically starting from the equivalent of a moderate salary threshold)
+- Credit score: Minimum 650–700 (higher scores get better interest rates)
+- Existing debt obligations should not exceed 40–50% of monthly income (debt-to-income ratio)
+- Must be a resident or citizen of the country where the loan is applied
+- Students generally do not qualify unless they have a co-applicant or guarantor with stable income
+- Employment type: Permanent employment preferred; contractual employees may face additional scrutiny
+
+Required Documents:
+- Completed loan application form
+- Government-issued photo ID (Passport, Driver's License, National ID Card, Voter ID)
+- Proof of address (Utility bill, Rental agreement, Bank statement — not older than 3 months)
+- PAN Card or Tax Identification Number
+- Income proof for salaried individuals:
+  - Latest 3–6 months salary slips
+  - Latest 6 months bank statements showing salary credits
+  - Form 16 or Income Tax Returns for the last 2 years
+- Income proof for self-employed individuals:
+  - Last 2–3 years Income Tax Returns with computation of income
+  - Last 6–12 months bank statements
+  - Business registration or license proof
+  - Profit and Loss statement and Balance Sheet (audited, if applicable)
+- Passport-size photographs (typically 2)
+- Employment verification letter or appointment letter (for salaried applicants)
+- Existing loan statements (if any) to assess current obligations
+
+Step-by-Step Process:
+1. Assess your financial need and determine the loan amount required. Avoid borrowing more than necessary.
+2. Check your credit score through an authorized credit bureau to understand your creditworthiness.
+3. Research and compare personal loan offerings from multiple banks and NBFCs based on interest rate, processing fee, tenure options, prepayment charges, and customer reviews.
+4. Use an online EMI calculator to estimate your monthly repayment obligation and ensure it fits within your budget.
+5. Select a lender and initiate the application process — either online through the lender's website/app or by visiting a branch.
+6. Fill out the personal loan application form with accurate personal, employment, and financial details.
+7. Upload or submit the required documents — photo ID, address proof, income proof, and bank statements.
+8. The lender will perform a credit check and verify your documents. This may include a verification call or physical verification visit.
+9. Upon successful verification, the lender will provide a loan offer specifying the approved amount, interest rate, tenure, EMI, and processing fee.
+10. Review the loan offer carefully. Negotiate terms if possible. Read the fine print regarding prepayment, foreclosure, and late payment charges.
+11. Accept the loan offer and sign the loan agreement.
+12. The lender disburses the loan amount to your bank account, typically within 24–72 hours of agreement execution.
+13. Set up auto-debit (ECS/NACH) for EMI payments from your bank account to avoid missed payments.
+14. Track your loan repayment schedule and maintain timely EMI payments to protect your credit score.
+
+Timeline:
+- Online application submission: 15–30 minutes
+- Document verification and credit check: 1–3 business days
+- Loan approval decision: 1–5 business days
+- Loan agreement signing: Same day as approval or within 1–2 days
+- Loan disbursement: 24–72 hours after agreement execution
+- Total turnaround (application to disbursement): 2–7 business days for salaried applicants; 5–14 business days for self-employed applicants
+- Some digital-first lenders offer instant approval and same-day disbursement for pre-qualified customers
+
+Common Rejection Reasons:
+- Low credit score (below 650)
+- High existing debt-to-income ratio exceeding lender thresholds
+- Insufficient or unstable income
+- Frequent job changes in the last 12 months (for salaried applicants)
+- Incomplete or inconsistent documentation
+- Negative remarks on credit report (defaults, settlements, write-offs)
+- Too many recent credit inquiries (indicating credit-hungry behavior)
+- Applicant's age exceeding the maximum age limit at loan maturity
+- Mismatch in information provided on application versus documents
+- Business losses or declining revenue trend (for self-employed applicants)
+- Bounced cheques or irregular bank account activity in recent months
+- Insufficient employment tenure (less than 6 months in current organization)

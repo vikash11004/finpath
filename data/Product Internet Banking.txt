@@ -1,0 +1,34 @@
+Product: Internet Banking
+
+Overview:
+Internet Banking allows customers to access banking services online anytime (24×7) to perform financial and non-financial transactions securely without visiting a bank branch.
+
+Eligibility:
+Existing bank account holder
+Indian resident
+Completed KYC verification
+Registered mobile number with bank
+
+Documents Required:
+Aadhaar (for KYC / e-KYC)
+PAN Card
+Registered mobile number
+Bank account details
+
+Step-by-Step Process:
+Receive internet banking registration link/SMS from bank
+Open registration portal
+Enter account and KYC details
+Verify using OTP authentication
+Create User ID and Password
+Internet banking activated
+
+Timeline:
+Activation usually completed within same day to 1 working day after verification.
+
+Common Rejection Reasons:
+Incomplete KYC verification
+Incorrect account details entered
+Mobile number not linked with account
+OTP authentication failure
+Invalid or mismatched documents

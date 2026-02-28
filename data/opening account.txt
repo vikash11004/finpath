@@ -1,0 +1,45 @@
+Product: Opening Account
+
+Overview: Opening an account refers to establishing an account-based
+relationship with a bank (Regulated Entity) in accordance with RBI
+guidelines. Whether it is a Savings Account or a Current Account, the
+process requires mandatory Know Your Customer (KYC) verification to
+confirm the identity, address, and financial details of the applicant.
+This ensures secure banking services and prevents misuse of the
+financial system.
+
+Eligibility: - Age 18+ (Minors allowed with guardian as per bank policy
+for savings accounts) - Indian resident (or eligible entity as per RBI
+norms) - Individuals, Sole Proprietors, Partnerships, Companies, Trusts,
+NGOs (for current accounts) - Completion of mandatory KYC process - All
+joint account holders must complete separate KYC
+
+Documents Required:
+
+For Individuals: - Any one Officially Valid Document (Passport / Driving
+Licence / Aadhaar / Voter ID / NREGA Job Card / NPR Letter) - PAN Card
+or Form 60 - Recent photograph - Address proof (if current address not
+present in OVD, utility bill or deemed OVD may be submitted temporarily)
+
+For Businesses / Entities (Current Account): - PAN of the entity -
+Business registration certificate / Incorporation certificate -
+Partnership deed / Memorandum & Articles of Association (as
+applicable) - Address proof of business - KYC documents of
+directors/partners/authorized signatories
+
+Step-by-Step Process: 1. Choose account type (Savings or Current) and
+mode (Branch visit / e-KYC / Video KYC / Digital onboarding) 2. Fill
+application form with personal/business and nominee details 3. Submit
+Officially Valid Documents and PAN/Form 60 4. Bank performs identity
+verification, address verification, and risk categorization 5. Upon
+successful verification, account number is generated and activated 6.
+Debit card/cheque book and digital banking services are issued
+
+Timeline: 1–5 working days (subject to successful KYC verification and
+document validation)
+
+Common Rejection Reasons: - Mismatch in KYC details - Invalid or expired
+Officially Valid Document - PAN/Form 60 not provided - Incomplete
+application form - Failure in Aadhaar OTP or Video KYC verification -
+Incorrect business documentation (for current accounts) - Non-compliance
+with RBI KYC norms
