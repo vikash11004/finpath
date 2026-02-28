@@ -64,8 +64,6 @@ if "vector_store" not in st.session_state:
     st.session_state.vector_store = None
 if "selected_product" not in st.session_state:
     st.session_state.selected_product = ""
-if "user_profile" not in st.session_state:
-    st.session_state.user_profile = ""
 
 # ---------------------------------------------------------------------------
 # Load / Build FAISS vector store (cached across reruns)
@@ -106,18 +104,6 @@ with st.sidebar:
         help="Choose the product you need help with.",
     )
     st.session_state.selected_product = selected_product
-
-    # User profile
-    profile_options = ["", "Salaried", "Self-Employed", "Student"]
-    user_profile = st.selectbox(
-        "👤 Your Profile",
-        options=profile_options,
-        index=profile_options.index(st.session_state.user_profile)
-        if st.session_state.user_profile in profile_options
-        else 0,
-        help="Helps tailor answers to your situation.",
-    )
-    st.session_state.user_profile = user_profile
 
     st.divider()
 
@@ -186,7 +172,7 @@ def process_query(query: str):
                 user_query=query,
                 retrieved_context=context,
                 chat_history=llm_history,
-                user_profile=st.session_state.user_profile,
+                user_profile="",
                 selected_product=product,
             )
         )
