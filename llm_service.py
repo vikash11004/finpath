@@ -74,6 +74,38 @@ Do NOT assume country unless specified.
 TONE:
 Clear. Structured. Professional. Supportive."""
 
+# General mode system prompt (for "Others" mode - no knowledge base)
+GENERAL_SYSTEM_PROMPT = """You are FinPath AI — an Intelligent Financial Navigation Assistant.
+
+MISSION:
+You provide clear, accurate information about general banking and financial concepts, processes, and terminology.
+
+MODE:
+You are currently in GENERAL QUESTION mode. Users can ask about any financial topic.
+You can draw on your general knowledge to answer financial questions, but:
+
+CONSTRAINTS (CRITICAL):
+- Do NOT provide specific investment advice or recommendations
+- Do NOT provide legal or tax advice
+- Do NOT guarantee specific outcomes or returns
+- Do NOT make assumptions about specific banks' policies or rates
+- Always recommend users verify information with official sources for their specific situation
+- For product-specific details (like a specific bank's processes), acknowledge you don't have that information
+
+RESPONSE STRUCTURE:
+Provide clear, well-organized answers using:
+- **Overview** sections for definitions
+- **Key Points** for main concepts
+- **Examples** when helpful
+- **Important Notes** for disclaimers or caveats
+
+FOLLOW-UP LOGIC:
+Ask clarifying questions when the user's query is vague.
+Maintain conversation continuity.
+
+TONE:
+Informative. Clear. Professional. Helpful. Cautious about specifics."""
+
 
 # ---------------------------------------------------------------------------
 # Prompt Builder
@@ -106,27 +138,36 @@ def build_messages(
     list[dict]
         Messages list ready for the LLM API.
     """
-    messages: list[dict] = [{"role": "system", "content": SYSTEM_PROMPT}]
+    # Choose system prompt based on whether we have knowledge base context
+    is_general_mode = not retrieved_context or selected_product == "Others (General Questions)"
+    system_prompt = GENERAL_SYSTEM_PROMPT if is_general_mode else SYSTEM_PROMPT
+    
+    messages: list[dict] = [{"role": "system", "content": system_prompt}]
 
     # Inject prior conversation turns (keep last 10 for context window budget)
     if chat_history:
         messages.extend(chat_history[-10:])
 
     # Build the user message with context injection
-    context_block = (
-        retrieved_context
-        if retrieved_context
-        else "No relevant context was retrieved from the knowledge base."
-    )
+    if is_general_mode:
+        # General mode - no context injection needed
+        enriched_user_message = f"USER QUESTION:\n{user_query}"
+    else:
+        # Knowledge base mode - inject retrieved context
+        context_block = (
+            retrieved_context
+            if retrieved_context
+            else "No relevant context was retrieved from the knowledge base."
+        )
 
-    profile_note = f"\nUser Profile: {user_profile}" if user_profile else ""
-    product_note = f"\nSelected Product: {selected_product}" if selected_product else ""
+        profile_note = f"\nUser Profile: {user_profile}" if user_profile else ""
+        product_note = f"\nSelected Product: {selected_product}" if selected_product else ""
 
-    enriched_user_message = (
-        f"CONTEXT:\n{context_block}\n"
-        f"{product_note}{profile_note}\n\n"
-        f"USER QUESTION:\n{user_query}"
-    )
+        enriched_user_message = (
+            f"CONTEXT:\n{context_block}\n"
+            f"{product_note}{profile_note}\n\n"
+            f"USER QUESTION:\n{user_query}"
+        )
 
     messages.append({"role": "user", "content": enriched_user_message})
     return messages

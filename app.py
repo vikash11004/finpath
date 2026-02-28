@@ -94,16 +94,61 @@ with st.sidebar:
     st.divider()
 
     # Product selection
-    product_options = ["", "Savings Account", "Personal Loan", "KYC Verification"]
+    product_options = [
+        "",
+        "Savings Account",
+        "Current Account",
+        "Opening Account",
+        "Personal Loan",
+        "KYC Verification",
+        "Internet Banking",
+        "Others (General Questions)"
+    ]
     selected_product = st.selectbox(
         "📂 Select Financial Product",
         options=product_options,
         index=product_options.index(st.session_state.selected_product)
         if st.session_state.selected_product in product_options
         else 0,
-        help="Choose the product you need help with.",
+        help="Choose a product for knowledge-based answers, or 'Others' for general financial questions.",
     )
     st.session_state.selected_product = selected_product
+
+    st.divider()
+
+    # Chat History Section
+    st.markdown("### 💬 Chat History")
+    
+    if st.session_state.chat_history:
+        msg_count = len([m for m in st.session_state.chat_history if m["role"] == "user"])
+        st.caption(f"**{msg_count}** message(s) in this conversation")
+        
+        # Show compact history
+        with st.expander("View conversation summary", expanded=False):
+            for i, msg in enumerate(st.session_state.chat_history):
+                if msg["role"] == "user":
+                    st.markdown(f"**You:** {msg['content'][:60]}{'...' if len(msg['content']) > 60 else ''}")
+                else:
+                    st.markdown(f"**AI:** {msg['content'][:60]}{'...' if len(msg['content']) > 60 else ''}")
+                if i < len(st.session_state.chat_history) - 1:
+                    st.markdown("---")
+        
+        # Download chat history
+        import json
+        from datetime import datetime
+        
+        chat_json = json.dumps(st.session_state.chat_history, indent=2)
+        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+        
+        st.download_button(
+            label="📥 Download History",
+            data=chat_json,
+            file_name=f"finpath_chat_{timestamp}.json",
+            mime="application/json",
+            use_container_width=True
+        )
+    else:
+        st.caption("No messages yet. Start a conversation!")
 
     st.divider()
 
@@ -123,6 +168,12 @@ st.markdown(
     '<p class="subtitle">Navigate Finance with Clarity</p>',
     unsafe_allow_html=True,
 )
+
+# Mode indicator
+if st.session_state.selected_product == "Others (General Questions)":
+    st.info("💡 **General Question Mode** — Ask any financial question. Responses are based on general knowledge, not specific to a product.", icon="ℹ️")
+elif st.session_state.selected_product:
+    st.success(f"📚 **Knowledge Base Mode** — Answers for **{st.session_state.selected_product}** are based on curated financial documents.", icon="✅")
 
 # ---------------------------------------------------------------------------
 # Chat History Display
@@ -148,11 +199,17 @@ def process_query(query: str):
     """Core query processing: retrieve context → call LLM → display response."""
     product = st.session_state.selected_product
 
-    # Enrich query with product context
-    enriched_query = f"{product}: {query}" if product else query
-
-    # Retrieve context from FAISS
-    context = retrieve_context(enriched_query, st.session_state.vector_store, k=4)
+    # Check if "Others" mode (skip RAG, use LLM directly)
+    is_others_mode = product == "Others (General Questions)"
+    
+    if is_others_mode:
+        # Direct LLM mode - no knowledge base retrieval
+        context = ""
+        enriched_query = query
+    else:
+        # Standard RAG mode - retrieve from knowledge base
+        enriched_query = f"{product}: {query}" if product else query
+        context = retrieve_context(enriched_query, st.session_state.vector_store, k=4)
 
     # Prepare LLM chat history (exclude current turn)
     llm_history = [
@@ -181,8 +238,10 @@ def process_query(query: str):
     st.session_state.chat_history.append({"role": "assistant", "content": response})
 
 
-# Suggestion buttons — show after at least one exchange
-if st.session_state.chat_history and st.session_state.selected_product:
+# Suggestion buttons — show after at least one exchange (but not in Others mode)
+if (st.session_state.chat_history and 
+    st.session_state.selected_product and 
+    st.session_state.selected_product != "Others (General Questions)"):
     cols = st.columns(3)
     suggestions = [
         ("✅ Check Eligibility", "Check Eligibility"),
@@ -197,7 +256,13 @@ if st.session_state.chat_history and st.session_state.selected_product:
 # ---------------------------------------------------------------------------
 # Chat Input
 # ---------------------------------------------------------------------------
-user_input = st.chat_input("Ask about a financial product or process …")
+# Dynamic prompt based on selected mode
+if st.session_state.selected_product == "Others (General Questions)":
+    input_prompt = "Ask any general financial question …"
+else:
+    input_prompt = "Ask about a financial product or process …"
+
+user_input = st.chat_input(input_prompt)
 
 if user_input:
     if not st.session_state.selected_product:
