@@ -1,0 +1,1347 @@
+{
+  "sources": {
+    "DFS": [
+      "Department of Financial Services",
+      "https://financialservices.gov.in/list-rrbs-functioning-country"
+    ],
+    "RBI": [
+      "Reserve Bank of India",
+      "https://www.rbi.org.in/scripts/banklinks.aspx"
+    ],
+    "NABARD": [
+      "NABARD",
+      "https://www.nabard.org/pdf/List-of-Entities-supervised-by-NABARD.pdf"
+    ],
+    "DICGC": [
+      "DICGC",
+      "https://www.dicgc.org.in/insured-banks"
+    ],
+    "SBS": [
+      "State Bank of Sikkim",
+      "https://www.statebankofsikkim.com/customercare/aboutus"
+    ]
+  },
+  "banks": [
+    {
+      "name": "Andhra Pradesh Grameena Bank",
+      "hq": "Amravati",
+      "sponsor": "Union Bank of India",
+      "domain": "www.apgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Andhra Pradesh"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Chaitanya Godavari Grameena Bank",
+        "Andhra Pragathi Grameena Bank",
+        "Saptagiri Grameena Bank"
+      ],
+      "guides": [
+        {
+          "title": "Crop loan enquiries",
+          "body": "Select your district, loan and branch in the bank’s crop-loan enquiry form. The form asks for contact information so the branch can follow up on the application.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://apgb.bank.in/apply-now/crop-loan"
+        },
+        {
+          "title": "Video KYC for a new account",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application video kyc for a new account",
+          "body": "The bank’s video KYC route is for Indian citizens residing in Andhra Pradesh who meet its new-customer criteria. Check the eligibility and document list on the application page before starting.",
+          "url": "https://apgb.bank.in/index.php/vkyc"
+        }
+      ]
+    },
+    {
+      "name": "Arunachal Pradesh Rural Bank",
+      "hq": "Naharlagun",
+      "sponsor": "State Bank of India",
+      "domain": "www.aprb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Arunachal Pradesh"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Kisan Credit Card at a branch",
+          "body": "The bank lists Kisan Credit Cards among its loan schemes. Visit a branch for the eligibility criteria, application terms and rate that apply to your proposal.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://www.aprb.bank.in/loans"
+        },
+        {
+          "title": "Savings account nomination",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application savings account nomination",
+          "body": "The bank lists nomination among its savings-account facilities. Select single or joint operation at opening and confirm the nominee instructions on the form.",
+          "url": "https://www.aprb.bank.in/depositschemes.php"
+        }
+      ]
+    },
+    {
+      "name": "Assam Gramin Bank",
+      "hq": "Guwahati",
+      "sponsor": "Punjab National Bank",
+      "domain": "agvb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Assam"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Assam Gramin Vikash Bank"
+      ],
+      "guides": [
+        {
+          "title": "Kisan Credit Card for tenant farmers",
+          "body": "The bank’s crop-credit page includes tenant farmers and sharecroppers, including farmer self-help groups and joint liability groups. Read the eligibility and security sections for the type of application you intend to submit.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://agvb.bank.in/menu-content/get-content/banking-product/loans-and-advances/agri-and-allied/kcc-crop"
+        },
+        {
+          "title": "Savings account eligibility and nomination",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application savings account eligibility and nomination",
+          "body": "The bank’s savings page sets out eligibility, balance requirements and supporting documents. It also describes successive and simultaneous nomination options.",
+          "url": "https://agvb.bank.in/menu-content/get-content/banking-product/deposit-schemes/savings-account/sb-account"
+        }
+      ]
+    },
+    {
+      "name": "Bihar Gramin Bank",
+      "hq": "Patna",
+      "sponsor": "Punjab National Bank",
+      "domain": "www.bgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Bihar"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Dakshin Bihar Gramin Bank",
+        "Uttar Bihar Gramin Bank"
+      ],
+      "guides": [
+        {
+          "title": "Understanding a Kisan Credit Card limit",
+          "body": "The bank separates the size of a crop loan from the way the KCC limit is fixed, disbursed and repaid. Use the relevant section to check each stage of your application.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://www.bgb.bank.in/kcc"
+        },
+        {
+          "title": "Opening a general savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application opening a general savings account",
+          "body": "Prepare identity and address proof for KYC. The bank’s general savings product page lists who can apply, the available nomination facility and transaction conditions.",
+          "url": "https://www.bgb.bank.in/index.php/saving-deposit"
+        }
+      ]
+    },
+    {
+      "name": "Chhattisgarh Gramin Bank",
+      "hq": "Raipur",
+      "sponsor": "State Bank of India",
+      "domain": "www.cgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Chhattisgarh"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Finding agricultural credit schemes",
+          "body": "The bank lists its Kisan Credit Card and Kisan Car Loan separately. Choose the scheme that matches the intended use of the funds before asking the branch for its application requirements.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://cgb.bank.in/Home/Page/Loans"
+        },
+        {
+          "title": "KYC for an additional account",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application kyc for an additional account",
+          "body": "The bank’s customer-service policy covers initial identification and periodic updates. An existing customer whose KYC is compliant need not repeat the identification exercise solely to open another account at the same bank.",
+          "url": "https://www.cgb.bank.in/assets/csp.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Gujarat Gramin Bank",
+      "hq": "Vadodara",
+      "sponsor": "Bank of Baroda",
+      "domain": "www.ggb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Gujarat"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Baroda Gujarat Gramin Bank",
+        "Saurashtra Gramin Bank"
+      ],
+      "guides": [
+        {
+          "title": "Crop credit for owners and tenants",
+          "body": "The agriculture loan page includes tenant farmers and sharecroppers in its Kisan Credit Card eligibility. Check the production-credit requirements for your crop before applying.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://www.ggb.bank.in/agri-loan.php"
+        },
+        {
+          "title": "Recording a nominee",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application recording a nominee",
+          "body": "The bank’s customer commitments provide for recording a nomination when opening an account. The account form also lets the customer indicate whether the nominee’s name should appear on account records.",
+          "url": "https://www.ggb.bank.in/bcsbi.php"
+        }
+      ]
+    },
+    {
+      "name": "Haryana Gramin Bank",
+      "hq": "Rohtak",
+      "sponsor": "Punjab National Bank",
+      "domain": "www.shgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Haryana"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Sarva Haryana Gramin Bank"
+      ],
+      "guides": [
+        {
+          "title": "Using the internet banking portal",
+          "body": "Use the bank’s internet banking portal to access its online banking service. Open the portal from the bank’s official website before entering credentials.",
+          "category": "Cards & digital banking",
+          "terms": "using the internet banking portal",
+          "url": "https://ibanking.shgb.bank.in/"
+        },
+        {
+          "title": "Managing accounts in internet banking",
+          "category": "Cards & digital banking",
+          "terms": "managing accounts in internet banking",
+          "body": "The bank lists account nicknames among its internet banking features. Use the bank’s internet-banking service menu to identify the available account controls.",
+          "url": "https://demo.circular.shgb.bank.in/products/Internet-Banking"
+        }
+      ]
+    },
+    {
+      "name": "Himachal Pradesh Gramin Bank",
+      "hq": "Mandi",
+      "sponsor": "Punjab National Bank",
+      "domain": "www.hpgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Himachal Pradesh"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "KCC evidence for leased farmland",
+          "body": "The bank describes an affidavit-based KCC route for certain landless labourers, sharecroppers, tenant farmers and oral lessees. Ask the branch which affidavit and applicable limit fit your circumstances.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://hpgb.bank.in/agriculture-loan"
+        },
+        {
+          "title": "Submitting an enquiry or grievance",
+          "category": "Service & disputes",
+          "terms": "submitting an enquiry or grievance",
+          "body": "Use the Contact Us page for an enquiry ticket. For a complaint, the bank directs customers to its separate grievance page and provides a channel for ATM and card issues.",
+          "url": "https://www.hpgb.bank.in/contact-us"
+        }
+      ]
+    },
+    {
+      "name": "Jammu and Kashmir Grameen Bank",
+      "hq": "Jammu",
+      "sponsor": "J and K Bank Ltd.",
+      "domain": "www.jkgrameen.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Jammu and Kashmir",
+        "Ladakh"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Financing cultivation through a Kisan Credit Card",
+          "body": "The bank’s Kisan Credit Card scheme covers cultivation and related needs through one facility. Ask the branch how the applicable scale of finance is used to assess the crop limit.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://www.jkgrameen.bank.in/loanschemes.aspx?id=19&product=Kissan_Credit_Card&type=Loans"
+        },
+        {
+          "title": "Choosing a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application choosing a savings account",
+          "body": "The bank offers more than one savings account variant, including a basic option. Use its savings page to match the account to your needs before applying.",
+          "url": "https://www.jkgrameen.bank.in/savingaccount.aspx"
+        }
+      ],
+      "aliases": [
+        "J&K Grameen Bank",
+        "Ellaquai Dehati Bank"
+      ],
+      "regionSource": "https://www.jkgrameen.bank.in/adminpanel/files/2212202551752109.pdf"
+    },
+    {
+      "name": "Jharkhand Gramin Bank",
+      "hq": "Ranchi",
+      "sponsor": "State Bank of India",
+      "domain": "www.jrgbank.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Jharkhand"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Jharkhand Rajya Gramin Bank"
+      ],
+      "guides": [
+        {
+          "title": "Kisan Credit Card expenses",
+          "body": "The Kisan Credit Card scheme covers cultivation needs and related expenses. Consult the bank’s list of eligible uses when preparing your crop-credit request.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://www.jrgbank.bank.in/kisan_credit_card"
+        },
+        {
+          "title": "Opening an account online",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application opening an account online",
+          "body": "The bank’s account-opening instructions direct applicants to start from Account Opening, upload the requested documents and enter nominee information.",
+          "url": "https://jrgbank.bank.in/index"
+        }
+      ]
+    },
+    {
+      "name": "Karnataka Grameena Bank",
+      "hq": "Ballari",
+      "sponsor": "Canara Bank",
+      "domain": "www.karnatakagb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Karnataka"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Karnataka Vikas Grameena Bank",
+        "Karnataka Gramin Bank",
+        "KVGB"
+      ],
+      "guides": [
+        {
+          "title": "Kisan Credit Card eligibility and security",
+          "body": "The bank includes tenant farmers and sharecroppers in its crop-credit eligibility. Its security section describes when the financed crops are pledged as security. Check the applicable amount band with your branch.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://karnatakagb.bank.in/banking-proserv/agriculture-loans/kcc"
+        },
+        {
+          "title": "Customer identification for KYC",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application customer identification for kyc",
+          "body": "The bank’s KYC FAQ explains which identification details it collects. A subsequent account may require updated documents if the initial account was opened under earlier standards.",
+          "url": "https://karnatakagb.bank.in/faq-on-kyc"
+        }
+      ]
+    },
+    {
+      "name": "Kerala Grameena Bank",
+      "hq": "Malappuram",
+      "sponsor": "Canara Bank",
+      "domain": "www.kgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Kerala"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Downloading account and KCC application forms",
+          "body": "The forms page has a KCC application for PM-KISAN beneficiaries and an account-opening form for savings and current accounts. Choose the form for the service you need and confirm the supporting documents with the branch.",
+          "category": "Accounts & KYC",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://kgb.bank.in/download-forms"
+        },
+        {
+          "title": "Opening an account with e-KYC",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application opening an account with e-kyc",
+          "body": "The bank offers Aadhaar-based e-KYC for account opening. Use its financial-inclusion page to check whether the service is available through the channel you intend to use.",
+          "url": "https://mail.kgb.bank.in/financial-inclusion/e-kyc"
+        }
+      ]
+    },
+    {
+      "name": "Madhya Pradesh Gramin Bank",
+      "hq": "Indore",
+      "sponsor": "Bank of India",
+      "domain": "www.mpgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Madhya Pradesh"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Agricultural credit for PM-KISAN beneficiaries",
+          "body": "Use the bank’s agricultural credit application for PM-KISAN beneficiaries when requesting a Kisan Credit Card through that route. Review the applicant and account fields with your branch before submission.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://mpgb.bank.in/edaftari/Simplified%20loan%20application%20proforma%20-%20KCC.pdf"
+        },
+        {
+          "title": "Identification at account opening",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application identification at account opening",
+          "body": "The bank’s KYC policy explains why it obtains identification documents at account opening. Ask the branch which evidence applies to the applicant and account type.",
+          "url": "https://mpgb.bank.in/policies/3.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Maharashtra Gramin Bank",
+      "hq": "Chhatrapati Sambhajinagar",
+      "sponsor": "Bank of Maharashtra",
+      "domain": "www.mahagramin.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Maharashtra"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Vidharbha Konkan Gramin Bank"
+      ],
+      "guides": [
+        {
+          "title": "Merchant payment notifications",
+          "body": "The bank’s annual report describes a soundbox service that announces payment activity for eligible account holders. Ask the branch about availability, onboarding and the service charge for your account.",
+          "category": "Payments & transfers",
+          "terms": "merchant payment notifications",
+          "url": "https://www.mahagramin.bank.in/writereaddata/doclibrary/6aaee8a9-224f-455b-a29e-f1d1fb634c4d.pdf"
+        },
+        {
+          "title": "Video KYC for savings accounts",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application video kyc for savings accounts",
+          "body": "The bank’s annual report describes its MGB Vishwas video KYC facility for opening savings accounts. Confirm availability and the current onboarding steps through the bank.",
+          "url": "https://www.mahagramin.bank.in/writereaddata/doclibrary/6aaee8a9-224f-455b-a29e-f1d1fb634c4d.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Manipur Rural Bank",
+      "hq": "Imphal",
+      "sponsor": "Punjab National Bank",
+      "domain": "www.manipurrural.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Manipur"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Agricultural credit beyond cultivation",
+          "body": "The bank identifies short-term cultivation, post-harvest expenses, produce marketing and farm household needs among the uses of agricultural credit. Identify the purpose when you approach a branch.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://manipurrural.bank.in/agricultural-credit/"
+        },
+        {
+          "title": "Preparing a savings account application",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application preparing a savings account application",
+          "body": "The deposit-schemes page links the KYC requirements for savings accounts. Review those documents before applying through the bank.",
+          "url": "https://manipurrural.bank.in/deposit-schemes/"
+        }
+      ]
+    },
+    {
+      "name": "Meghalaya Rural Bank",
+      "hq": "Shillong",
+      "sponsor": "State Bank of India",
+      "domain": "www.meghalayaruralbank.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Meghalaya"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Applying for a personal loan",
+          "body": "Contact a Meghalaya Rural Bank branch or submit an enquiry through the bank’s personal-loan page. The bank reviews the documents before deciding on the application.",
+          "category": "Loans & credit",
+          "terms": "personal loan application eligibility",
+          "url": "https://www.meghalayaruralbank.bank.in/personal-loan.php"
+        },
+        {
+          "title": "Authorising mobile banking transactions",
+          "category": "Cards & digital banking",
+          "terms": "authorising mobile banking transactions",
+          "body": "The mobile banking terms describe debits to accounts enabled for the service. Check which account you are authorising when registering for mobile banking.",
+          "url": "https://meghalayaruralbank.bank.in/wp-content/uploads/2024/03/Terms-Conditions-Mobile-Banking.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Mizoram Rural Bank",
+      "hq": "Aizwal",
+      "sponsor": "State Bank of India",
+      "domain": "www.mrb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Mizoram"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Kisan Credit Card and allied activities",
+          "body": "The bank describes KCC credit for farming, including certain machinery and allied agricultural needs. Check the activity and repayment terms before applying.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://www.mrb.bank.in/kcc"
+        },
+        {
+          "title": "Basic savings deposit account",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application basic savings deposit account",
+          "body": "The bank requires valid KYC documents for this basic account. Its product page also explains what to do if you already hold a savings account with the bank.",
+          "url": "https://mrb.bank.in/basicsaving"
+        }
+      ]
+    },
+    {
+      "name": "Nagaland Rural Bank",
+      "hq": "Kohima",
+      "sponsor": "State Bank of India",
+      "domain": "www.nrb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Nagaland"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Personal and corporate internet banking",
+          "body": "The bank provides separate personal and corporate banking access through its official internet banking portal. Choose the login route for the account you operate.",
+          "category": "Cards & digital banking",
+          "terms": "personal and corporate internet banking",
+          "url": "https://inb.nrb.bank.in/NGRB/"
+        },
+        {
+          "title": "Checking deposit account service charges",
+          "category": "Deposits & savings",
+          "terms": "checking deposit account service charges",
+          "body": "Use the service-charge schedule to identify the relevant account type. Confirm with the bank whether a newer schedule applies before acting on a quoted fee.",
+          "url": "https://www.nrb.bank.in/dl/ServiceCharges_updated2024.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Odisha Grameen Bank",
+      "hq": "Bhubaneswar",
+      "sponsor": "Indian Overseas Bank",
+      "domain": "www.odishabank.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Odisha"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Odisha Gramya Bank",
+        "Utkal Grameen Bank"
+      ],
+      "guides": [
+        {
+          "title": "Checking a working-capital service charge",
+          "body": "The bank’s published service-charge circular distinguishes initial sanction from later working-capital service events. Match the facility and event to the relevant entry, and ask whether a newer circular applies.",
+          "category": "Business banking",
+          "terms": "checking a working-capital service charge",
+          "url": "https://odishabank.bank.in/assets/images/download/servicecharges/Website%20Revised%20Service%20Charge%20Circular%20from%2001.05.2025.pdf"
+        },
+        {
+          "title": "Consent for Aadhaar e-KYC",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application consent for aadhaar e-kyc",
+          "body": "The bank’s Aadhaar privacy document explains the purpose of authentication and its consent requirements for e-KYC. Read those details before authorising verification.",
+          "url": "https://www.odishabank.bank.in/storage/app/media/uidai-data-privacy-and-security-controls-for-aadhaar-holders-1.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Puducherry Grama Bank",
+      "hq": "Puducherry",
+      "sponsor": "Indian Bank",
+      "domain": "www.pygb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Puducherry"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Puduvai Bharathiar Grama Bank"
+      ],
+      "guides": [
+        {
+          "title": "Crop loans for tenant farmers",
+          "body": "The KCC crop page includes tenants, oral lessees and sharecroppers. It lists repayment and security conditions separately. Contact the branch to confirm the documents for your landholding arrangement.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://pygb.bank.in/loan/kcc-crop"
+        },
+        {
+          "title": "Savings account documents",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application savings account documents",
+          "body": "The bank’s savings-account page directs new applicants to their nearest branch for account-opening documents. Check the requirements for the chosen savings variant.",
+          "url": "https://pygb.bank.in/deposit/savings-bank-account"
+        }
+      ]
+    },
+    {
+      "name": "Punjab Gramin Bank",
+      "hq": "Kapurthala",
+      "sponsor": "Punjab National Bank",
+      "domain": "www.pgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Punjab"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Agriculture and allied-activity loans",
+          "body": "The bank lists PGB Kisan Credit Card and other agriculture facilities on its agriculture-loan page. Eligibility for livestock or fisheries depends on the chosen scheme and may involve ownership or leasing of sheds or ponds.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://pgb.bank.in/retail-loans/agriculture-loan"
+        },
+        {
+          "title": "Opening an account through kiosk banking",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application opening an account through kiosk banking",
+          "body": "The bank says its business correspondent locations can open new core-banking accounts. Ask a listed kiosk which account and identification process it supports.",
+          "url": "https://pgb.bank.in/financial-inc/kiosk-banking"
+        }
+      ]
+    },
+    {
+      "name": "Rajasthan Gramin Bank",
+      "hq": "Jaipur",
+      "sponsor": "State Bank of India",
+      "domain": "www.rgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Rajasthan"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Rajasthan Marudhara Gramin Bank",
+        "Baroda Rajasthan Kshetriya Gramin Bank"
+      ],
+      "guides": [
+        {
+          "title": "Finding agricultural lending rates",
+          "body": "The bank’s lending-rate schedule includes Kisan Credit Card, animal husbandry and fisheries facilities. Match the scheme and amount band and confirm the rate and effective date with the branch.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://www.rgb.bank.in/chargerate"
+        },
+        {
+          "title": "Completing KYC for a small account",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application completing kyc for a small account",
+          "body": "The bank’s small-account page sets balance, transaction and validity conditions. Full KYC is required to continue unrestricted use when the applicable thresholds are exceeded.",
+          "url": "https://rgb.bank.in/small-account"
+        }
+      ]
+    },
+    {
+      "name": "Tamil Nadu Grama Bank",
+      "hq": "Salem",
+      "sponsor": "Indian Bank",
+      "domain": "www.tngb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Tamil Nadu"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Kisan Credit Card crop repayment",
+          "body": "The bank’s crop KCC page sets out eligibility, loan period and repayment separately. Ask the nearest branch to apply those terms to your cropping pattern.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://tngb.bank.in/loans/agriculture/kisan-credit-card-crop"
+        },
+        {
+          "title": "Opening a savings bank account",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application opening a savings bank account",
+          "body": "Visit the nearest branch with officially valid identity and address evidence. The savings account offers nomination, which can be recorded when applying.",
+          "url": "https://tngb.bank.in/deposits/regular/sbaccount"
+        }
+      ]
+    },
+    {
+      "name": "Telangana Grameena Bank",
+      "hq": "Hyderabad",
+      "sponsor": "State Bank of India",
+      "domain": "www.tgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Telangana"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Using a Kisan Credit Card account",
+          "body": "The bank says farmers can place savings in the KCC loan account. Crop insurance availability depends on the notified crop and scheme. Check coverage for your crop and season.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://tgb.bank.in/loans/kcc-kisan-credit-card"
+        },
+        {
+          "title": "Savings account eligibility",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application savings account eligibility",
+          "body": "The bank’s savings account is available to individuals with valid KYC documents. It lists nomination as an account facility.",
+          "url": "https://tgb.bank.in/deposits/savings-bank-account"
+        }
+      ]
+    },
+    {
+      "name": "Tripura Gramin Bank",
+      "hq": "Agartala",
+      "sponsor": "Punjab National Bank",
+      "domain": "www.tripuragramin.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Tripura"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Reporting an ATM transaction problem",
+          "body": "The bank publishes an ATM complaint form. Use its official channel to submit the requested account, card and transaction details and keep a copy of the complaint reference.",
+          "category": "Service & disputes",
+          "terms": "reporting an atm transaction problem",
+          "url": "https://tripuragramin.bank.in/pdf/ATM-Complaint-Form.pdf"
+        },
+        {
+          "title": "Making a deceased-depositor claim without a nominee",
+          "category": "Service & disputes",
+          "terms": "making a deceased-depositor claim without a nominee",
+          "body": "The bank publishes a claim form for accounts without a nominee. Select the appropriate account or term-deposit section and ask the branch which supporting records are needed.",
+          "url": "https://tripuragramin.bank.in/pdf/Deceased-Claim-Form-Without-Nominee.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Uttar Pradesh Gramin Bank",
+      "hq": "Lucknow",
+      "sponsor": "Bank of Baroda",
+      "domain": "upgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Uttar Pradesh"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Baroda U.P. Bank",
+        "Aryavart Bank",
+        "Prathama U.P. Gramin Bank"
+      ],
+      "guides": [
+        {
+          "title": "Continuing an account after the rural-bank merger",
+          "body": "The bank’s merger FAQ says existing accounts of Aryavart Bank, Baroda U.P. Bank and Prathama U.P. Gramin Bank transferred automatically to Uttar Pradesh Gramin Bank. It distinguishes existing deposits from deposits opened after the merger.",
+          "category": "Accounts & KYC",
+          "terms": "continuing an account after the rural-bank merger",
+          "url": "https://upgb.bank.in/webdata/pdf/FAQ%20English-revised.pdf"
+        },
+        {
+          "title": "Checking charges on deposit accounts",
+          "category": "Deposits & savings",
+          "terms": "checking charges on deposit accounts",
+          "body": "The bank publishes a separate deposit service-charge schedule. Identify the account event and check the effective date before relying on a fee.",
+          "url": "https://upgb.bank.in/pdf-2025-5/Service-Charges-on-Deposit.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Uttarakhand Gramin Bank",
+      "hq": "Dehradun",
+      "sponsor": "State Bank of India",
+      "domain": "ukgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "Uttarakhand"
+      ],
+      "registry": "DFS",
+      "guides": [
+        {
+          "title": "Kisan Credit Card repayment options",
+          "body": "The bank describes flexible repayment for its agricultural Kisan Credit Card. Contact the branch for the repayment arrangement applicable to the proposed crop loan.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://ukgb.bank.in/kisan-credit-card"
+        },
+        {
+          "title": "Financial-inclusion savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application financial-inclusion savings account",
+          "body": "Prepare identity and address evidence for the bank’s financial-inclusion savings account. Its product page also lists nomination and cheque collection.",
+          "url": "https://ukgb.bank.in/financial-inclusion/savings-bank-account"
+        }
+      ]
+    },
+    {
+      "name": "West Bengal Gramin Bank",
+      "hq": "Kolkata",
+      "sponsor": "Punjab National Bank",
+      "domain": "www.wbgb.bank.in",
+      "group": "Regional rural",
+      "states": [
+        "West Bengal"
+      ],
+      "registry": "DFS",
+      "aliases": [
+        "Bangiya Gramin Vikash Bank",
+        "Paschim Banga Gramin Bank",
+        "Uttarbanga Kshetriya Gramin Bank"
+      ],
+      "guides": [
+        {
+          "title": "Bangiya Kishan Credit Card",
+          "body": "The bank offers a single credit facility for agriculture and allied activities under the Bangiya Kishan Credit Card scheme. Ask the branch to assess which farming needs can be included in your application.",
+          "category": "Loans & credit",
+          "terms": "agriculture agricultural loan crop kcc farmer kisan credit card",
+          "url": "https://www.wbgb.bank.in/Bangiya-Kishan-Credit-Card.aspx"
+        },
+        {
+          "title": "Single and joint savings accounts",
+          "category": "Accounts & KYC",
+          "terms": "savings account opening documents kyc nomination application single and joint savings accounts",
+          "body": "The bank allows a savings account in one individual’s name or jointly in multiple individuals’ names. Confirm the operating instructions when opening a joint account.",
+          "url": "https://www.wbgb.bank.in/Savings-Bank.aspx"
+        }
+      ]
+    },
+    {
+      "name": "Coastal Local Area Bank",
+      "domain": "coastal.bank.in",
+      "group": "Local area",
+      "registry": "RBI",
+      "states": [
+        "Andhra Pradesh",
+        "Telangana"
+      ],
+      "guides": [
+        {
+          "title": "Finding a local branch",
+          "body": "The bank’s branch network serves districts in Andhra Pradesh and Telangana. Use the branch information on its website to find a location serving your area.",
+          "category": "Service & disputes",
+          "terms": "finding a local branch",
+          "url": "https://coastal.bank.in/"
+        }
+      ]
+    },
+    {
+      "name": "Krishna Bhima Samruddhi Local Area Bank",
+      "domain": "www.kbsbank.bank.in",
+      "group": "Local area",
+      "registry": "RBI",
+      "states": [
+        "Telangana",
+        "Andhra Pradesh",
+        "Karnataka"
+      ],
+      "aliases": [
+        "KBS Bank",
+        "Krishna Bhima Samruddhi LAB"
+      ],
+      "guides": [
+        {
+          "title": "Accessing local savings and credit services",
+          "body": "KBS Bank describes savings and credit services in its operating districts, including doorstep banking. Contact the bank for the branch or service point assigned to your locality.",
+          "category": "Accounts & KYC",
+          "terms": "accessing local savings and credit services",
+          "url": "https://www.kbsbank.bank.in/introduction.php"
+        }
+      ]
+    },
+    {
+      "name": "Capital Small Finance Bank",
+      "domain": "www.capital.bank.in",
+      "group": "Small finance",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "Take your KYC documents and passport-sized photographs to a branch. Complete the account-opening application there.",
+          "url": "https://www.capital.bank.in/home/accounts/savings/normal-savings-account"
+        }
+      ]
+    },
+    {
+      "name": "ESAF Small Finance Bank",
+      "domain": "www.esaf.bank.in",
+      "group": "Small finance",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "Apply online, place an enquiry through the bank’s website or visit a branch. Its FAQ says an existing customer’s introduction is unnecessary when the prescribed identity and address evidence is provided.",
+          "url": "https://www.esaf.bank.in/products/faqs-savings/"
+        }
+      ]
+    },
+    {
+      "name": "Suryoday Small Finance Bank",
+      "domain": "suryoday.bank.in",
+      "group": "Small finance",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "Use the resident individual account-opening form. Select the account and balance requirement, then complete the nomination section according to your choice.",
+          "url": "https://suryoday.bank.in/cms/uploads/AOF_Resident_Individual_Dec24_da336fc6c0.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Utkarsh Small Finance Bank",
+      "domain": "www.utkarsh.bank.in",
+      "group": "Small finance",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "The downloads page includes an individual savings account-opening form in Hindi. Select the correct language and product before completing the form.",
+          "url": "https://www.utkarsh.bank.in/download-forms"
+        }
+      ]
+    },
+    {
+      "name": "slice Small Finance Bank",
+      "domain": "slice.bank.in",
+      "group": "Small finance",
+      "registry": "RBI",
+      "aliases": [
+        "North East Small Finance Bank"
+      ],
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "The customer-service page offers individual account-opening forms in English and Hindi. It lists separate declarations for tax residency and small accounts.",
+          "url": "https://slice.bank.in/customer-service/"
+        }
+      ]
+    },
+    {
+      "name": "Jana Small Finance Bank",
+      "domain": "www.jana.bank.in",
+      "group": "Small finance",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "The bank directs regular-savings applicants to a branch and publishes a KYC document list on its product page. Check the list before meeting its relationship manager.",
+          "url": "https://www.jana.bank.in/savings-account/regular-saving/"
+        }
+      ]
+    },
+    {
+      "name": "Shivalik Small Finance Bank",
+      "domain": "shivalik.bank.in",
+      "group": "Small finance",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "The bank publishes an individual account-opening form for savings accounts. Enter the branch and account details and complete the applicant sections.",
+          "url": "https://shivalik.bank.in/assets/upload/downloadforms/English-savings-accounts.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Unity Small Finance Bank",
+      "domain": "unity.bank.in",
+      "group": "Small finance",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening an NRE or NRO account",
+          "category": "NRI & forex",
+          "terms": "non resident NRE NRO application account opening",
+          "body": "The non-resident account form distinguishes NRE and NRO accounts and allows a new application or an update. Select the residency category and account type before submitting the form.",
+          "url": "https://unity.bank.in/docs/form-downloads/nre-saving-form-unity.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Airtel Payments Bank",
+      "domain": "www.airtelpayments.bank.in",
+      "group": "Payments",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "An applicant can open a savings account at an Airtel Payments Bank banking point or through the Airtel Thanks app. Check the identification and mobile requirements for the route you choose.",
+          "url": "https://www.airtelpayments.bank.in/frequently-asked-questions/account-opening"
+        }
+      ]
+    },
+    {
+      "name": "India Post Payments Bank",
+      "domain": "ippbonline.bank.in",
+      "group": "Payments",
+      "registry": "RBI",
+      "aliases": [
+        "IPPB"
+      ],
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "The bank offers its regular savings account at access points and through doorstep banking. Its product page explains how the account can be linked to a Post Office Savings Account.",
+          "url": "https://ippbonline.bank.in/en/web/ippb/regular-saving-account"
+        }
+      ]
+    },
+    {
+      "name": "FINO Payments Bank",
+      "domain": "fino.bank.in",
+      "group": "Payments",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "The bank accepts savings-account requests at branches, registered merchant points, through customer care or through its website. Verify that a merchant point is registered before submitting documents.",
+          "url": "https://www.fino.bank.in/customer-care-frequently-asked-questions"
+        }
+      ]
+    },
+    {
+      "name": "Jio Payments Bank",
+      "domain": "www.jiopayments.bank.in",
+      "group": "Payments",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "The bank’s FAQ lists a PAN card among the requirements for opening a savings account. Consult the account-opening instructions to complete the application.",
+          "url": "https://www.jiopayments.bank.in/faqs/"
+        }
+      ]
+    },
+    {
+      "name": "NSDL Payments Bank",
+      "domain": "nsdlpayments.bank.in",
+      "group": "Payments",
+      "registry": "RBI",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings account KYC application opening documents",
+          "body": "Complete the account-opening form and supply the prescribed supporting documents, including officially valid identification and address evidence where applicable.",
+          "url": "https://www.nsdlpayments.bank.in/terms_and_conditions.php"
+        }
+      ]
+    },
+    {
+      "name": "AB Bank",
+      "domain": "abbl.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "American Express Banking Corporation",
+      "domain": "www.americanexpress.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Australia and New Zealand Banking Group",
+      "domain": "www.anz.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Barclays Bank Plc.",
+      "domain": "www.barclays.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Bank of America",
+      "domain": "bofa-india.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Bank of Bahrain and Kuwait B.S.C.",
+      "domain": "bbkindia.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Bank of Ceylon",
+      "domain": "www.boc.lk",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Bank of China",
+      "domain": "www.bankofchina.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Bank of Nova Scotia",
+      "domain": "www.scotiabank.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "BNP Paribas",
+      "domain": "www.bnpparibas.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Citibank N.A.",
+      "domain": "www.citigroup.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Coöperatieve Rabobank U.A.",
+      "domain": "www.rabobank.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Credit Agricole Corporate and Investment Bank",
+      "domain": "www.ca-cib.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "CTBC Bank Co.",
+      "domain": "www.ctbcbank.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Deutsche Bank A.G.",
+      "domain": "www.deutsche.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Doha Bank Q.P.S.C",
+      "domain": "dohabank.co.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Emirates NBD Bank P.J.S.C",
+      "domain": "www.emiratesnbd.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "First Abu Dhabi Bank PJSC",
+      "domain": "www.bankfab.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "FirstRand Bank",
+      "domain": "www.firstrand.co.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Industrial and Commercial Bank of China",
+      "domain": "www.icbcindia.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Industrial Bank of Korea",
+      "domain": "in.globalibk.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "J.P. Morgan Chase Bank N.A.",
+      "domain": "www.jpmorgan.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "JSC VTB Bank",
+      "domain": "vtb.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "KEB Hana Bank",
+      "domain": "global.1qbank.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Kookmin Bank",
+      "domain": "kbstar.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Mashreq bank P.S.C",
+      "domain": "mashreq.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Mizuho Bank",
+      "domain": "www.mizuhogroup.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "MUFG Bank",
+      "domain": "www.bk.mufg.jp",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Nong Hyup Bank",
+      "domain": "nonghyup.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "NatWest Markets Plc",
+      "domain": "www.natwestmarkets.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "PT Bank Maybank Indonesia TBK",
+      "domain": "www.maybank.co.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Qatar National Bank (Q.P.S.C.)",
+      "domain": "qnb.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Sberbank",
+      "domain": "www.sberbank.co.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "SBM Bank (India)",
+      "domain": "www.sbm.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Shinhan Bank",
+      "domain": "in.shinhanglobal.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Societe Generale",
+      "domain": "www.societegenerale.asia",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Sonali Bank",
+      "domain": "www.sonalibank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Sumitomo Mitsui Banking Corporation",
+      "domain": "www.smbc.co.jp",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "United Overseas Bank",
+      "domain": "uob.bank.in",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "Woori Bank",
+      "domain": "go.wooribank.com",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "UBS AG",
+      "group": "Foreign",
+      "registry": "RBI"
+    },
+    {
+      "name": "State Bank of Sikkim",
+      "alias": "SBS",
+      "domain": "www.statebankofsikkim.com",
+      "group": "State-owned",
+      "states": [
+        "Sikkim"
+      ],
+      "registry": "SBS",
+      "guides": [
+        {
+          "title": "Opening a savings account",
+          "category": "Accounts & KYC",
+          "terms": "savings application account opening documents",
+          "body": "Complete the bank’s prescribed account-opening application. Submit it with the required documents at a State Bank of Sikkim branch.",
+          "url": "https://www.statebankofsikkim.com/products/accounts/savings"
+        }
+      ]
+    }
+  ]
+}

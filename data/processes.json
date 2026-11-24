@@ -565,5 +565,118 @@
     "terms": "internet net banking mobile app digital registration login credentials phishing OTP",
     "body": "Reach the bank from its official website or its published app listing. Use the bank’s registration or reset service and keep your registered mobile available for verification.\n\nAvoid sharing a password, PIN or verification code with anyone. When a link or call claims access has been suspended, open the bank’s own channel independently.",
     "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+  },
+  {
+    "title": "Checking deposit insurance at a cooperative bank",
+    "category": "Deposits & savings",
+    "terms": "deposit insurance insured dicgc five lakh multiple branches savings fixed deposit cooperative society coverage",
+    "body": "Look up the exact institution in DICGC’s insured-bank directory. At an insured bank, eligible principal and interest held by one depositor in the same right and capacity are combined across branches. The aggregate cover is up to ₹5 lakh. Deposits at separately insured banks are assessed separately. Primary cooperative societies are outside this insurance scheme.",
+    "url": "https://www.dicgc.org.in/FAQs",
+    "groups": [
+      "Cooperative",
+      "State cooperative",
+      "District central cooperative"
+    ]
+  },
+  {
+    "title": "Submitting a willingness form when withdrawals are restricted",
+    "category": "Service & disputes",
+    "terms": "DICGC RBI withdrawal restrictions frozen account all inclusive directions insured depositor willingness claim alternate bank account",
+    "body": "Check the DICGC notice for the affected bank and its submission deadline. Give the bank your signed willingness form, identification and verified alternate account details through its designated channel. The bank compiles depositor claims for DICGC. Keep the acknowledgement and check the notice for how payment will be made.",
+    "url": "https://www.dicgc.org.in/sites/default/files/2024-09/PR_PaymentUnderSection_18A_DICGC_Act_Banks_Placed_Under_AID_ByRBI.pdf",
+    "groups": [
+      "Cooperative",
+      "State cooperative",
+      "District central cooperative"
+    ]
+  },
+  {
+    "title": "Claiming a deceased depositor’s balance",
+    "category": "Service & disputes",
+    "terms": "death deceased depositor nominee survivor succession legal heir claim settlement cooperative",
+    "body": "Ask the bank for its claim form and whether a nomination or survivorship mandate is recorded. Supply proof of death and the claimant’s identification. A valid nominee or survivor can generally receive payment once the bank verifies the claim and checks for a restraining order. Where there is no such mandate, ask for the legal-heir claim route and its applicable document threshold.",
+    "url": "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=12901",
+    "groups": [
+      "Cooperative",
+      "State cooperative",
+      "District central cooperative",
+      "Regional rural",
+      "Local area"
+    ]
+  },
+  {
+    "title": "Tracing an unclaimed rural cooperative bank deposit",
+    "category": "Service & disputes",
+    "terms": "inoperative dormant unclaimed deposits DEA fund UDRN activate reactivation KYC rural cooperative",
+    "body": "Check the bank’s published unclaimed-deposit list for the account holder and any Unclaimed Deposit Reference Number. Contact the bank with the reference and identification to start a claim or reactivation. The bank must complete the applicable KYC checks before activating the account.",
+    "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12987&Mode=0",
+    "groups": [
+      "State cooperative",
+      "District central cooperative"
+    ]
+  },
+  {
+    "title": "Kisan Credit Card eligibility for tenant farmers",
+    "category": "Loans & credit",
+    "terms": "agriculture agricultural crop loan tenant farmer oral lessee sharecropper KCC joint liability group credit eligibility",
+    "body": "A tenant farmer or sharecropper may apply under the KCC scheme. Farmer self-help groups and joint liability groups can also qualify. Identify the cultivation or allied activity to be financed, then ask the participating lender which records it accepts for the individual or group application.",
+    "url": "https://fasalrin.gov.in/eligibility",
+    "groups": [
+      "Regional rural",
+      "Local area",
+      "State cooperative",
+      "District central cooperative"
+    ]
+  },
+  {
+    "title": "Kisan Credit Card for fishers and fish farmers",
+    "category": "Loans & credit",
+    "terms": "fish fisheries aquaculture farmer pond KCC working capital agricultural loan livestock eligibility",
+    "body": "Identify the fishing or aquaculture activity and whether you apply individually or through an eligible group. For inland fisheries, ownership or lease of the relevant asset and any necessary authorisation affect eligibility. The credit limit follows the applicable scale of finance. Ask the participating lender how it assesses your activity.",
+    "url": "https://www.dof.gov.in/offerings/schemes-and-services/details/kisan-credit-card-2-ITMyUTMtQWa",
+    "groups": [
+      "Regional rural",
+      "Local area",
+      "State cooperative",
+      "District central cooperative"
+    ]
+  },
+  {
+    "title": "Finding the right rural bank",
+    "category": "Business banking",
+    "terms": "rrb regional rural bank gramin grameen grameena sponsor farmers",
+    "body": "Regional rural banks provide credit and other banking services in areas notified by the central government. They are jointly owned by the central government, the state government and a sponsor bank. Use the rural-bank directory to identify the institution for your state, its headquarters and its sponsor.",
+    "url": "https://financialservices.gov.in/banking",
+    "groups": [
+      "Regional rural"
+    ]
+  },
+  {
+    "title": "Finding a local area bank",
+    "category": "Business banking",
+    "terms": "lab local area bank district local banking branch",
+    "body": "A local area bank serves customers in a defined geographical area. Its purpose includes mobilising local savings and making credit available for local economic activity. Check the bank’s own service area before travelling to a branch.",
+    "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=5817",
+    "groups": [
+      "Local area"
+    ]
+  },
+  {
+    "title": "Finding the district cooperative bank or local credit society",
+    "category": "Business banking",
+    "terms": "primary agricultural credit society PACS DCCB district central cooperative state apex cooperative farming agriculture",
+    "body": "In a three-tier system, a farmer can approach a village primary agricultural credit society, which works with a district central cooperative bank and the state apex bank. Some states use a two-tier or mixed structure. Identify the society or bank serving your locality and ask which institution handles your application.",
+    "url": "https://www.nabard.org/auth/writereaddata/file/Report%20of%20the%20Working%20Group%20on%20RBS.pdf",
+    "groups": [
+      "District central cooperative",
+      "State cooperative"
+    ]
+  },
+  {
+    "title": "Finding long-term agricultural development credit",
+    "category": "Loans & credit",
+    "terms": "SCARDB PCARDB land development bank state cooperative agriculture rural development long term credit land mortgage farm capital investment",
+    "body": "For a long-term farm investment, identify the agricultural and rural development institution serving your state. In a federal structure, individual borrowers approach the affiliated primary development bank. In a unitary structure the state institution lends directly through branches. Use the federation’s member information to find the right starting point, then confirm local eligibility and security requirements.",
+    "url": "https://nafcard.org/members-1/organizational-structure-1/organizational-structure-1-1"
   }
 ]

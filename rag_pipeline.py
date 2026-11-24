@@ -4,14 +4,11 @@ import json
 import math
 import re
 from collections import Counter
-from pathlib import Path
+from directory import BANKS, BANK_BY_NAME, REGISTRIES, DATA, extract, named_banks
 from urllib.parse import urlsplit
 
-DATA = Path(__file__).resolve().parent / "data"
 REVIEWED = "2026-11-24"
-BANKS = json.loads((DATA / "banks.json").read_text(encoding="utf-8"))
 GENERAL = json.loads((DATA / "processes.json").read_text(encoding="utf-8"))
-BANK_BY_NAME = {bank["name"]: bank for bank in BANKS}
 STOP = set("a an and are as at bank banking banks be by can could do does for from have how i in india indian is it me my of on or please process should steps tell that the their them there this to want what which with would you your about explain some any need needed required requirements particular".split())
 GENERIC = set("account document application eligibility fee charge rate interest detail time take much long list open apply check next step current".split())
 ALIASES = {"documents":"document", "documentation":"document", "charges":"charge", "fees":"fee", "rates":"rate", "savings":"saving", "accounts":"account", "loans":"loan", "deposits":"deposit", "opening":"open", "payments":"payment", "transfers":"transfer", "housing":"home", "house":"home", "mortgage":"home", "vkyc":"kyc", "identification":"identity", "withdrawals":"withdrawal", "applying":"apply", "eligibile":"eligibility", "eligible":"eligibility", "creditcard":"credit card", "netbanking":"internet banking", "fixed":"fixed", "fd":"fixed deposit", "salary":"salaried", "proofs":"document", "papers":"document", "kyc":"kyc"}
@@ -21,26 +18,9 @@ def tokens(value):
     words = re.findall(r"[a-z0-9]+", value.lower())
     return [term for word in words if word not in STOP for term in ALIASES.get(word, word).split()]
 
-def named_banks(query):
-    matches = []
-    for bank in BANKS:
-        aliases = [bank["name"], bank["alias"], bank["name"].replace("&", "and")]
-        if bank["name"] == "IDFC FIRST Bank":
-            aliases.append("IDFC First")
-        for name in aliases:
-            for match in re.finditer(r"(?<!\w)" + re.escape(name) + r"(?!\w)", query, re.I):
-                matches.append((match.start(), match.end(), bank["name"]))
-    result, end = [], -1
-    for start, stop, name in sorted(matches, key=lambda m: (m[0], -m[1])):
-        if start >= end:
-            if name not in result:
-                result.append(name)
-            end = stop
-    return result
-
 def issuer(url):
     host = urlsplit(url).hostname or ""
-    return next((b["name"] for b in BANKS if host == b["domain"] or host.endswith("." + b["domain"])), "")
+    return next((b["name"] for b in BANKS if b.get("domain") and (host == b["domain"].removeprefix("www.") or host.endswith("." + b["domain"].removeprefix("www.")))), "")
 
 DOCS = []
 for item in GENERAL:
@@ -65,14 +45,11 @@ def source(doc):
     return {k: doc[k] for k in ("title", "url", "publisher")}
 
 def public_catalog():
-    return {"reviewed": REVIEWED, "banks": [{k:v for k,v in b.items() if k != "guides"} for b in BANKS],
-            "guides": [{k:d[k] for k in ("id","title","category","body","url","publisher","bank","shared","terms")} for d in DOCS]}
+    return {"reviewed": REVIEWED, "registries": REGISTRIES, "banks": [{k:v for k,v in b.items() if k != "guides"} for b in BANKS],
+            "guides": [dict({k:d[k] for k in ("id","title","category","body","url","publisher","bank","shared","terms")}, groups=d.get("groups", [])) for d in DOCS]}
 
 def without_bank(query, banks):
-    for name in sorted(banks, key=len, reverse=True):
-        for alias in (name, name.replace("&", "and"), BANK_BY_NAME[name]["alias"]):
-            query = re.sub(r"(?<!\w)" + re.escape(alias) + r"(?!\w)", " ", query, flags=re.I)
-    return query
+    return extract(query)[1] if banks else query
 
 def retrieve(query, history, selected=None):
     explicit = named_banks(query)
@@ -99,6 +76,8 @@ def retrieve(query, history, selected=None):
     rails = terms & {"upi","imps","neft","rtgs","fastag","aeps","nach","ppf","scss","nro","nre","fcnr"}
     ranked = []
     for doc in DOCS:
+        if doc.get("groups") and banks and not all(BANK_BY_NAME[b]["group"] in doc["groups"] for b in banks):
+            continue
         if doc["bank"] and banks and doc["bank"] not in banks:
             continue
         if not banks and not doc["shared"]:

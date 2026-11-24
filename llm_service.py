@@ -5,6 +5,7 @@ import re
 from pathlib import Path
 from urllib.error import URLError
 from urllib.request import Request, urlopen
+from directory import directory_list, match_names, profile, registry_source
 from rag_pipeline import BANK_BY_NAME, named_banks, retrieve, source, tokens, without_bank
 
 def load_config():
@@ -45,7 +46,30 @@ def synthesise(query, history, banks, docs):
         return None
 
 def answer(query, history, selected):
+    previous = history[-1] if history else {}
+    explicit, _, ambiguous = match_names(query)
+    if ambiguous and selected not in ambiguous:
+        choices = "\n".join("• " + name for name in ambiguous)
+        return result("Several institutions use that name. Which one do you mean?\n\n" + choices, [], [], [registry_source(BANK_BY_NAME[n]) for n in ambiguous], "guide")
+    listing = directory_list(query, previous)
+    if listing and (not explicit or re.search(r"\b(?:banks|rrbs|dccbs)\b", query, re.I)):
+        return listing
     banks, docs = retrieve(query, history, selected)
+    records = [BANK_BY_NAME[name] for name in banks]
+    remaining = without_bank(query, banks)
+    about_profile = re.search(r"\b(sponsor(?:ed|s)?|head\s?(?:office|quarters?)|headquartered|located|location|profile|which state|what type|bank type|what kind|based|former name)\b", remaining, re.I)
+    intro = re.fullmatch(r"(?:tell me about|what is|what about|who is|about|introduce|overview of|show me|information about)?", remaining.strip())
+    if records and (about_profile or (intro and not previous.get("docs") and previous.get("intent") != "deposit_rates")):
+        links = [registry_source(b) for b in records]
+        for b in records:
+            if b.get("regionSource"):
+                links.append({"title":"Service area", "url":b["regionSource"], "publisher":b["name"]})
+        message = "\n\n".join(profile(b) for b in records)
+        return result(message, banks, [], links, "guide")
+    payment_product = re.search(r"\b(loans?|lending|mortgage|fd|rd|fixed deposit|recurring deposit|credit card)\b", query, re.I)
+    if records and payment_product and all(b["group"] == "Payments" for b in records):
+        return result("Payments banks can offer savings and current accounts and payment services. They cannot issue their own loans, credit cards or fixed and recurring deposits. For a partner product, check which institution is issuing it.", banks, [], [
+            {"title":"Services offered by payments banks", "publisher":"Reserve Bank of India", "url":"https://rbi.org.in/commonman/images/FAME202426022024.pdf"}], "guide")
     prior_titles = " ".join(s["title"] for s in history[-1].get("sources",[])) if history else ""
     deposit = re.search(r"\b(fd|fixed|deposit|deposits)\b",query,re.I)
     price = re.search(r"\b(rate|rates|apy|yield|percent|percentage)\b",query,re.I)
@@ -55,16 +79,27 @@ def answer(query, history, selected):
     if (price and (deposit or contextual_rate)) or continuing_rate:
         if not banks:
             return dict(result("Which bank’s fixed deposit rate would you like to check? The applicable rate also depends on the tenure, amount and depositor category.", [], [], [], "guide"),intent="deposit_rates")
-        sources = [{"title":name+" · Deposit rates", "publisher":name,"url":BANK_BY_NAME[name].get("rates","https://"+BANK_BY_NAME[name]["domain"])} for name in banks]
-        content = "Open the linked bank rate schedule and check its effective date. Match the tenure, deposit amount, residency and senior-citizen category to your deposit. Confirm the quoted rate at booking."
+        sources = []
+        details = []
+        for b in records:
+            if b.get("rates"):
+                sources.append({"title":"Deposit rate schedule","publisher":b["name"],"url":b["rates"]})
+                details.append(b["name"] + " publishes the linked deposit rate schedule. Check its effective date, tenure, amount and customer category.")
+            else:
+                sources.append(registry_source(b))
+                details.append("The directory has no verified deposit rate schedule for " + b["name"] + ". Confirm the product, tenure and applicable rate directly with the institution.")
+        content = "\n\n".join(details)
         return dict(result(content,banks,docs,sources,"guide"),intent="deposit_rates")
     if not docs:
         if banks:
-            links = [{"title":"Official bank website","url":"https://"+BANK_BY_NAME[b]["domain"],"publisher":b} for b in banks]
-            return result("I couldn’t verify this detail for "+", ".join(banks)+" in the reviewed guides. Use the bank’s official product or service page to confirm it.",banks,[],links,"guide")
+            links = [{"title":"Official bank website","url":"https://"+b["domain"],"publisher":b["name"]} if b.get("domain") else registry_source(b) for b in records]
+            return result("I couldn’t verify this detail for "+", ".join(banks)+" in the reviewed guides. Confirm the applicable terms directly with the institution.",banks,[],links,"guide")
         content = "I couldn’t find a reviewed guide that answers that question. Which banking product or process are you asking about? You can name a bank and describe what you want to do."
         return result(content,banks,[],[],"guide")
-    model = synthesise(query,history,banks,docs)
+    if records and any(not any(d["bank"] == b["name"] for d in docs) for b in records):
+        model = None
+    else:
+        model = synthesise(query,history,banks,docs)
     if model:
         return result(model,banks,docs,[source(d) for d in docs],"ai")
     chosen = docs[:1]
