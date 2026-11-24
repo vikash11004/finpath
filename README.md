@@ -1,192 +1,37 @@
-# 🏦 FinPath AI
+# FinPath AI
 
-**Regulatory-Aware Financial Navigation System with RAG-Powered Chatbot**
+A local dashboard for Indian banking questions, bank-specific process guides and saved conversations. The interface, artwork, search index and reviewed content ship with the application.
 
-FinPath AI simplifies complex banking and financial processes into clear, structured, step-by-step guidance. It is powered by a Retrieval-Augmented Generation (RAG) pipeline using FAISS vector search and Llama 3 via Groq.
+## Run
 
----
+On Windows, double-click **Start FinPath.cmd** with Python 3.10 or newer installed. It opens the dashboard in your browser. Keep the launcher window open while using the app.
 
-## Features
+From this directory on any platform:
 
-- **RAG Pipeline** — Retrieves relevant knowledge chunks from locally stored financial process documents using FAISS + Sentence Transformers.
-- **Structured Responses** — Every answer follows a consistent format: Overview, Step-by-Step Process, Required Documents, Eligibility, Timeline, and Common Mistakes.
-- **Context-Grounded** — Responses are based ONLY on the retrieved knowledge base. No hallucination.
-- **Streaming Chat** — Real-time token streaming for a responsive chat experience.
-- **Product-Aware** — Users select a financial product (Savings Account, Personal Loan, KYC) to scope their queries.
-- **Profile-Aware** — Supports Salaried, Self-Employed, and Student user profiles.
-- **Suggested Actions** — Quick-action buttons for common follow-up queries.
-
----
-
-## Tech Stack
-
-| Component         | Technology                              |
-| ----------------- | --------------------------------------- |
-| Frontend          | Streamlit                               |
-| Vector Database   | FAISS (faiss-cpu)                       |
-| Embeddings        | sentence-transformers/all-MiniLM-L6-v2  |
-| LLM               | Llama 3 70B (via Groq API)              |
-| Framework         | LangChain                               |
-| Language          | Python 3.10+                            |
-
----
-
-## Project Structure
-
-```
-finpath_ai/
-├── app.py                 # Streamlit frontend
-├── rag_pipeline.py        # RAG: load, chunk, embed, index, retrieve
-├── llm_service.py         # LLM service layer (Groq API + system prompt)
-├── data/
-│   ├── savings_account.txt
-│   ├── personal_loan.txt
-│   └── kyc.txt
-├── faiss_index/           # Auto-generated FAISS index files
-├── .env                   # API key configuration
-├── requirements.txt
-└── README.md
+```sh
+python app.py --open
 ```
 
----
+The default address is [Open FinPath](http://127.0.0.1:8765). Use `--port 9000` to choose another local port. With `--open`, the launcher can choose a free port if the requested one is occupied. No package installation or model download is required.
 
-## Quick Start
+## Workspace
 
-### 1. Clone & Navigate
+- **Dashboard** opens the assistant, directory, topic collections and your recent chats.
+- **Bank directory** covers the 12 public-sector and 21 domestic private-sector banks in the RBI directory, plus AU, Equitas, Ujjivan, DBS India, HSBC India and Standard Chartered India. Each profile links to its official sources.
+- **Process library** covers accounts and KYC, deposits and savings, payments, cards and digital banking, loans, service issues, NRI and forex, and business banking. Bank-specific coverage varies by product.
+- **AI assistant** accepts a bank in the question or the bank selector. Follow-up questions use the current conversation. The source chips open the underlying official material.
+- **Chat history** lets you search and reopen saved threads. Conversation settings let you rename, archive or restore a chat. Export a conversation as JSON from its chat header. Ctrl/Cmd K searches banks, guides and chats together.
 
-```bash
-cd finpath_ai
-```
+## Knowledge and answers
 
-### 2. Create Virtual Environment (Recommended)
+The November 24, 2026 edition contains curated summaries of bank documents and official guidance. Bank names and classifications were checked against the [RBI bank directory](https://rbi.org.in/scripts/banklinks.aspx). Each guide includes its own source. Pricing and terms can change after review. For deposit rate questions the assistant links to the issuer so the user can select the right tenure, customer type and effective date.
 
-```bash
-python -m venv venv
-venv\Scripts\activate        # Windows
-# source venv/bin/activate   # macOS/Linux
-```
+`data/banks.json` contains bank profiles and issuer-specific guides. `data/processes.json` contains wider process guides and worked bank examples. The local relevance index rebuilds in memory on startup. To update coverage, edit the records, review the linked sources, update the review date in `rag_pipeline.py` and restart. Earlier unsourced text files are retained for reference and excluded from retrieval.
 
-### 3. Install Dependencies
+Library answers work offline. To enable synthesis through Groq, configure `GROQ_API_KEY` in a local `.env` file or environment variable. `LLM_MODEL`, `LLM_TEMPERATURE` and `LLM_MAX_TOKENS` are optional. When enabled, Groq receives the question, matching evidence and up to five previous exchanges from that chat. If the service is unavailable, FinPath returns a labelled library answer. Set `FINPATH_OFFLINE=1` in the process environment to force local answering.
 
-```bash
-pip install -r requirements.txt
-```
+## Conversation storage
 
-### 4. Configure API Key
+SQLite stores completed questionâ€“answer pairs and source snapshots in `var/workspace.sqlite3`. The persistent, HTTP-only workspace cookie associates a browser profile with its conversations. Use the same browser profile and hostname when returning. Clearing the cookie loses browser access to that workspace. Set `FINPATH_DB` to choose a different database location. The server binds to loopback for local use.
 
-Get a **free** Groq API key from [https://console.groq.com](https://console.groq.com).
-
-Edit the `.env` file:
-
-```env
-GROQ_API_KEY=gsk_your_actual_key_here
-```
-
-### 5. Run the Application
-
-```bash
-streamlit run app.py
-```
-
-The app will open at `http://localhost:8501`.
-
----
-
-## How It Works
-
-```
-User Question
-      │
-      ▼
-┌─────────────┐
-│  Product +   │
-│  Query       │
-│  Enrichment  │
-└──────┬──────┘
-       │
-       ▼
-┌─────────────┐      ┌──────────────┐
-│   FAISS      │◄────│  Knowledge   │
-│   Vector     │     │  Base (.txt) │
-│   Search     │     └──────────────┘
-└──────┬──────┘
-       │ Top-4 Chunks
-       ▼
-┌─────────────┐
-│  System      │
-│  Prompt +    │
-│  Context +   │
-│  User Query  │
-└──────┬──────┘
-       │
-       ▼
-┌─────────────┐
-│  Llama 3     │
-│  (via Groq)  │
-└──────┬──────┘
-       │
-       ▼
-  Structured Response
-```
-
-1. User selects a financial product and asks a question.
-2. The query is enriched with product context and sent to FAISS.
-3. Top 4 relevant knowledge chunks are retrieved.
-4. Chunks are injected into the system prompt alongside the user question.
-5. Llama 3 generates a structured, context-grounded response.
-6. Response is streamed to the Streamlit chat interface.
-
----
-
-## Knowledge Base
-
-Add new financial products by creating `.txt` files in the `data/` directory following this format:
-
-```
-Product: [Product Name]
-
-Overview:
-...
-
-Eligibility Criteria:
-...
-
-Required Documents:
-...
-
-Step-by-Step Process:
-1.
-2.
-3.
-
-Timeline:
-...
-
-Common Rejection Reasons:
-...
-```
-
-After adding new files, **delete the `faiss_index/` folder** and restart the app to rebuild the index.
-
----
-
-## Configuration
-
-All configuration is managed via the `.env` file:
-
-| Variable          | Default              | Description                     |
-| ----------------- | -------------------- | ------------------------------- |
-| `GROQ_API_KEY`    | *(required)*         | Your Groq API key               |
-| `LLM_MODEL`       | `llama3-70b-8192`    | Groq model identifier           |
-| `LLM_TEMPERATURE` | `0.2`                | Response creativity (0.0–1.0)   |
-| `LLM_MAX_TOKENS`  | `1024`               | Max tokens in response          |
-
----
-
-## License
-
-This project is for educational and demonstration purposes.
-
----
-
-*Built with precision for the intersection of AI and financial services.*
+Run the regression checks from this directory with `python -m unittest discover -s tests`.

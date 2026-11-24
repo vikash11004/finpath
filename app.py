@@ -1,273 +1,204 @@
-"""
-app.py — Streamlit Frontend for FinPath AI
+"""FinPath's local web application. Start with python app.py."""
+import argparse
+from contextlib import closing
+from datetime import datetime, timezone
+from http.cookies import SimpleCookie
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+import json
+import mimetypes
+import os
+from pathlib import Path
+import re
+import secrets
+import sqlite3
+import webbrowser
+from urllib.parse import urlsplit
+from uuid import UUID
 
-Regulatory-Aware Financial Navigation System with RAG-powered Chatbot.
+from llm_service import answer
+from rag_pipeline import BANK_BY_NAME, public_catalog
 
-Author : FinPath AI Team
-Version: 1.0.0
-"""
+BASE = Path(__file__).resolve().parent
+DB = Path(os.getenv("FINPATH_DB", BASE / "var" / "workspace.sqlite3"))
+CATALOG = public_catalog()
+ASSETS = {"/": "index.html", "/ui.js": "ui.js", "/style.css": "style.css", "/bank-glass.webp": "bank-glass.webp", "/mark.svg":"mark.svg"}
 
-import streamlit as st
-from rag_pipeline import initialize_vector_store, retrieve_context
-from llm_service import generate_response_stream
+def connect():
+    conn = sqlite3.connect(DB, timeout=10)
+    conn.row_factory = sqlite3.Row
+    return conn
 
-# ---------------------------------------------------------------------------
-# Page Configuration
-# ---------------------------------------------------------------------------
-st.set_page_config(
-    page_title="FinPath AI",
-    page_icon="🏦",
-    layout="wide",
-    initial_sidebar_state="expanded",
-)
+def init_db():
+    DB.parent.mkdir(parents=True,exist_ok=True)
+    with closing(connect()) as conn:
+        conn.executescript("""
+        PRAGMA journal_mode=WAL;
+        CREATE TABLE IF NOT EXISTS chats (
+          id TEXT PRIMARY KEY, owner TEXT NOT NULL, title TEXT NOT NULL, bank TEXT NOT NULL,
+          updated TEXT NOT NULL, turns TEXT NOT NULL, revision INTEGER NOT NULL);
+        CREATE INDEX IF NOT EXISTS chat_owner_updated ON chats(owner, updated DESC);
+        """)
+        columns = {row["name"] for row in conn.execute("PRAGMA table_info(chats)")}
+        if "archived" not in columns:
+            conn.execute("ALTER TABLE chats ADD COLUMN archived INTEGER NOT NULL DEFAULT 0")
+            conn.commit()
 
-# ---------------------------------------------------------------------------
-# Custom CSS
-# ---------------------------------------------------------------------------
-st.markdown(
-    """
-    <style>
-    /* Header styling */
-    .main-title {
-        font-size: 2.4rem;
-        font-weight: 800;
-        color: #1a1a2e;
-        margin-bottom: 0;
-    }
-    .subtitle {
-        font-size: 1.1rem;
-        color: #6c757d;
-        margin-top: -8px;
-        margin-bottom: 24px;
-    }
-    /* Suggested action buttons */
-    .stButton > button {
-        border-radius: 20px;
-        font-size: 0.85rem;
-        padding: 6px 18px;
-    }
-    /* Sidebar polish */
-    section[data-testid="stSidebar"] > div {
-        padding-top: 1.5rem;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
+class Problem(Exception):
+    def __init__(self, status, message):
+        self.status, self.message = status, message
 
-# ---------------------------------------------------------------------------
-# Session State Initialisation
-# ---------------------------------------------------------------------------
-if "chat_history" not in st.session_state:
-    st.session_state.chat_history = []  # list of {"role": ..., "content": ...}
-if "vector_store" not in st.session_state:
-    st.session_state.vector_store = None
-if "selected_product" not in st.session_state:
-    st.session_state.selected_product = ""
+def uuid_value(value):
+    try:
+        return str(UUID(value))
+    except (ValueError, TypeError, AttributeError):
+        raise Problem(400,"Invalid conversation or request identifier.") from None
 
-# ---------------------------------------------------------------------------
-# Load / Build FAISS vector store (cached across reruns)
-# ---------------------------------------------------------------------------
-@st.cache_resource(show_spinner="Loading knowledge base …")
-def get_vector_store():
-    """Load or build the FAISS vector store (runs once per session)."""
-    return initialize_vector_store()
+def get_chat(conn, chat_id, owner):
+    row = conn.execute("SELECT * FROM chats WHERE id=? AND owner=?", (chat_id,owner)).fetchone()
+    if row is None:
+        return None
+    return {k:json.loads(row[k]) if k=="turns" else row[k] for k in ("id","title","bank","updated","revision","archived","turns")}
 
+def manage_chat(owner, data):
+    cid = uuid_value(data.get("id"))
+    title, archived = data.get("title"), data.get("archived")
+    if not isinstance(title,str) or not 1 <= len(title.strip()) <= 100 or type(archived) is not bool:
+        raise Problem(400,"Enter a title of 1 to 100 characters.")
+    with closing(connect()) as conn, conn:
+        cur = conn.execute("UPDATE chats SET title=?, archived=? WHERE id=? AND owner=?",
+                           (title.strip(),int(archived),cid,owner))
+        if not cur.rowcount:
+            raise Problem(404,"Conversation not found in this workspace.")
+        return get_chat(conn,cid,owner)
 
-try:
-    st.session_state.vector_store = get_vector_store()
-except Exception as e:
-    st.error(f"Failed to initialise knowledge base: {e}")
-    st.stop()
+def send_turn(owner, data):
+    cid, rid = uuid_value(data.get("id")), uuid_value(data.get("request"))
+    question, bank, revision = data.get("question"), data.get("bank",""), data.get("revision",0)
+    if not isinstance(question,str) or not 1<=len(question.strip())<=3000:
+        raise Problem(400,"Enter a question of 1 to 3,000 characters.")
+    if not isinstance(bank,str) or (bank and bank not in BANK_BY_NAME) or type(revision) is not int:
+        raise Problem(400,"Invalid bank or conversation version.")
+    question = question.strip()
+    with closing(connect()) as conn:
+        chat = get_chat(conn,cid,owner)
+    turns = chat["turns"] if chat else []
+    if any(t["request"]==rid for t in turns):
+        return chat
+    if revision != len(turns):
+        raise Problem(409,"This conversation changed in another tab. Review it and send your question again.")
+    reply = answer(question,turns,bank)
+    updated = datetime.now(timezone.utc).isoformat(timespec="milliseconds")
+    turns.append(dict(question=question, request=rid, **reply))
+    title = chat["title"] if chat else question[:72]
+    active_bank = reply["banks"][0] if len(reply["banks"])==1 else ""
+    with closing(connect()) as conn, conn:
+        conn.execute("BEGIN IMMEDIATE")
+        latest = get_chat(conn,cid,owner)
+        if latest and any(t["request"]==rid for t in latest["turns"]):
+            return latest
+        if (latest["revision"] if latest else 0) != revision:
+            raise Problem(409,"A newer message has arrived. Review the conversation and retry.")
+        if latest:
+            conn.execute("UPDATE chats SET bank=?,updated=?,turns=?,revision=? WHERE id=? AND owner=?",
+                         (active_bank,updated,json.dumps(turns),len(turns),cid,owner))
+        else:
+            try:
+                conn.execute("INSERT INTO chats (id,owner,title,bank,updated,turns,revision) VALUES (?,?,?,?,?,?,?)",
+                             (cid,owner,title,active_bank,updated,json.dumps(turns),len(turns)))
+            except sqlite3.IntegrityError:
+                raise Problem(409,"Start a new conversation and try again.") from None
+        return get_chat(conn,cid,owner)
 
-# ---------------------------------------------------------------------------
-# Sidebar
-# ---------------------------------------------------------------------------
-with st.sidebar:
-    st.image(
-        "https://img.icons8.com/fluency/96/bank-building.png",
-        width=64,
-    )
-    st.markdown("## FinPath AI")
-    st.caption("Regulatory-Aware Financial Navigation")
+class Handler(BaseHTTPRequestHandler):
+    def reply(self,status,body,kind="application/json; charset=utf-8"):
+        payload = body if isinstance(body,bytes) else json.dumps(body,ensure_ascii=False).encode()
+        self.send_response(status)
+        self.send_header("Content-Type",kind)
+        self.send_header("Content-Length",str(len(payload)))
+        self.send_header("Cache-Control","no-store")
+        self.send_header("X-Content-Type-Options","nosniff")
+        self.send_header("Referrer-Policy","no-referrer")
+        self.send_header("Content-Security-Policy","default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
+        if getattr(self,"fresh_cookie",None):
+            self.send_header("Set-Cookie",f"finpath_workspace={self.fresh_cookie}; Path=/; HttpOnly; SameSite=Strict; Max-Age=31536000")
+        self.end_headers()
+        self.wfile.write(payload)
 
-    st.divider()
+    def owner(self):
+        cookie = SimpleCookie()
+        cookie.load(self.headers.get("Cookie",""))
+        token = cookie.get("finpath_workspace")
+        if token and re.fullmatch(r"[A-Za-z0-9_-]{43}",token.value):
+            return token.value
+        self.fresh_cookie = secrets.token_urlsafe(32)
+        return self.fresh_cookie
 
-    # Product selection
-    product_options = [
-        "",
-        "Savings Account",
-        "Current Account",
-        "Opening Account",
-        "Personal Loan",
-        "KYC Verification",
-        "Internet Banking",
-        "Others (General Questions)"
-    ]
-    selected_product = st.selectbox(
-        "📂 Select Financial Product",
-        options=product_options,
-        index=product_options.index(st.session_state.selected_product)
-        if st.session_state.selected_product in product_options
-        else 0,
-        help="Choose a product for knowledge-based answers, or 'Others' for general financial questions.",
-    )
-    st.session_state.selected_product = selected_product
+    def do_GET(self):
+        path = urlsplit(self.path).path
+        if path in ASSETS:
+            f = BASE / "web" / ASSETS[path]
+            self.reply(200,f.read_bytes(),mimetypes.guess_type(f.name)[0] or "application/octet-stream")
+        elif path=="/api/catalog":
+            self.reply(200,CATALOG)
+        elif path=="/api/chats":
+            with closing(connect()) as conn:
+                rows = conn.execute("SELECT id,title,bank,updated,revision,archived FROM chats WHERE owner=? ORDER BY updated DESC",(self.owner(),))
+                self.reply(200,[dict(row) for row in rows])
+        elif re.fullmatch(r"/api/chats/[a-f0-9-]{36}",path):
+            with closing(connect()) as conn:
+                chat = get_chat(conn,path.split("/")[-1],self.owner())
+            self.reply(200,chat) if chat else self.reply(404,{"error":"Conversation not found in this workspace."})
+        else:
+            self.reply(404,{"error":"Page not found."})
 
-    st.divider()
+    def do_POST(self):
+        if self.path not in ("/api/turn","/api/chat-settings"):
+            self.reply(404,{"error":"Route not found."})
+            return
+        try:
+            origin = self.headers.get("Origin")
+            if origin and urlsplit(origin).netloc != self.headers.get("Host"):
+                raise Problem(403,"Open FinPath in the same browser tab.")
+            length = int(self.headers.get("Content-Length","0"))
+            if not 0<length<=32768 or self.headers.get_content_type()!="application/json":
+                raise Problem(400,"Invalid message.")
+            data = json.loads(self.rfile.read(length))
+            if not isinstance(data,dict):
+                raise Problem(400,"Invalid message.")
+            handle = send_turn if self.path=="/api/turn" else manage_chat
+            self.reply(200,handle(self.owner(),data))
+        except Problem as exc:
+            self.reply(exc.status,{"error":exc.message})
+        except (ValueError,UnicodeError):
+            self.reply(400,{"error":"Invalid message format."})
+        except sqlite3.Error:
+            self.reply(503,{"error":"Could not save the conversation. Please retry."})
 
-    # Chat History Section
-    st.markdown("### 💬 Chat History")
-    
-    if st.session_state.chat_history:
-        msg_count = len([m for m in st.session_state.chat_history if m["role"] == "user"])
-        st.caption(f"**{msg_count}** message(s) in this conversation")
-        
-        # Show compact history
-        with st.expander("View conversation summary", expanded=False):
-            for i, msg in enumerate(st.session_state.chat_history):
-                if msg["role"] == "user":
-                    st.markdown(f"**You:** {msg['content'][:60]}{'...' if len(msg['content']) > 60 else ''}")
-                else:
-                    st.markdown(f"**AI:** {msg['content'][:60]}{'...' if len(msg['content']) > 60 else ''}")
-                if i < len(st.session_state.chat_history) - 1:
-                    st.markdown("---")
-        
-        # Download chat history
-        import json
-        from datetime import datetime
-        
-        chat_json = json.dumps(st.session_state.chat_history, indent=2)
-        timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-        
-        st.download_button(
-            label="📥 Download History",
-            data=chat_json,
-            file_name=f"finpath_chat_{timestamp}.json",
-            mime="application/json",
-            use_container_width=True
-        )
-    else:
-        st.caption("No messages yet. Start a conversation!")
+    def log_message(self,format,*args):
+        # Local use: keep chat IDs and private prompts out of access logs.
+        pass
 
-    st.divider()
+def main():
+    parser = argparse.ArgumentParser(description="FinPath local banking workspace")
+    parser.add_argument("--port",type=int,default=8765)
+    parser.add_argument("--open",action="store_true",help="Open the dashboard in your browser")
+    args = parser.parse_args()
+    init_db()
+    try:
+        server = ThreadingHTTPServer(("127.0.0.1",args.port),Handler)
+    except OSError:
+        if not args.open:
+            raise
+        server = ThreadingHTTPServer(("127.0.0.1",0),Handler)
+    with server:
+        address = f"http://127.0.0.1:{server.server_port}"
+        print(f"FinPath is available at {address}",flush=True)
+        if args.open:
+            webbrowser.open(address)
+        try:
+            server.serve_forever()
+        except KeyboardInterrupt:
+            pass
 
-    # Reset button
-    if st.button("🔄 Reset Conversation", use_container_width=True):
-        st.session_state.chat_history = []
-        st.rerun()
-
-    st.divider()
-    st.caption("Built with FAISS · LangChain · Llama 3")
-
-# ---------------------------------------------------------------------------
-# Main Panel — Header
-# ---------------------------------------------------------------------------
-st.markdown('<p class="main-title">🏦 FinPath AI</p>', unsafe_allow_html=True)
-st.markdown(
-    '<p class="subtitle">Navigate Finance with Clarity</p>',
-    unsafe_allow_html=True,
-)
-
-# Mode indicator
-if st.session_state.selected_product == "Others (General Questions)":
-    st.info("💡 **General Question Mode** — Ask any financial question. Responses are based on general knowledge, not specific to a product.", icon="ℹ️")
-elif st.session_state.selected_product:
-    st.success(f"📚 **Knowledge Base Mode** — Answers for **{st.session_state.selected_product}** are based on curated financial documents.", icon="✅")
-
-# ---------------------------------------------------------------------------
-# Chat History Display
-# ---------------------------------------------------------------------------
-for msg in st.session_state.chat_history:
-    with st.chat_message(msg["role"]):
-        st.markdown(msg["content"])
-
-# ---------------------------------------------------------------------------
-# Suggested Action Buttons (shown when there is chat history)
-# ---------------------------------------------------------------------------
-def handle_suggestion(suggestion_text: str):
-    """Inject a suggested question into the chat flow."""
-    product = st.session_state.selected_product
-    if not product:
-        st.warning("Please select a financial product from the sidebar first.")
-        return
-    full_query = f"{suggestion_text} for {product}"
-    process_query(full_query)
-
-
-def process_query(query: str):
-    """Core query processing: retrieve context → call LLM → display response."""
-    product = st.session_state.selected_product
-
-    # Check if "Others" mode (skip RAG, use LLM directly)
-    is_others_mode = product == "Others (General Questions)"
-    
-    if is_others_mode:
-        # Direct LLM mode - no knowledge base retrieval
-        context = ""
-        enriched_query = query
-    else:
-        # Standard RAG mode - retrieve from knowledge base
-        enriched_query = f"{product}: {query}" if product else query
-        context = retrieve_context(enriched_query, st.session_state.vector_store, k=4)
-
-    # Prepare LLM chat history (exclude current turn)
-    llm_history = [
-        {"role": m["role"], "content": m["content"]}
-        for m in st.session_state.chat_history
-    ]
-
-    # Add user message to chat history
-    st.session_state.chat_history.append({"role": "user", "content": query})
-    with st.chat_message("user"):
-        st.markdown(query)
-
-    # Generate and stream assistant response
-    with st.chat_message("assistant"):
-        response = st.write_stream(
-            generate_response_stream(
-                user_query=query,
-                retrieved_context=context,
-                chat_history=llm_history,
-                user_profile="",
-                selected_product=product,
-            )
-        )
-
-    # Persist assistant response
-    st.session_state.chat_history.append({"role": "assistant", "content": response})
-
-
-# Suggestion buttons — show after at least one exchange (but not in Others mode)
-if (st.session_state.chat_history and 
-    st.session_state.selected_product and 
-    st.session_state.selected_product != "Others (General Questions)"):
-    cols = st.columns(3)
-    suggestions = [
-        ("✅ Check Eligibility", "Check Eligibility"),
-        ("📄 View Required Documents", "View Required Documents"),
-        ("📋 Explain Process Step-by-Step", "Explain the complete process step-by-step"),
-    ]
-    for col, (label, text) in zip(cols, suggestions):
-        with col:
-            if st.button(label, key=f"sug_{label}", use_container_width=True):
-                handle_suggestion(text)
-
-# ---------------------------------------------------------------------------
-# Chat Input
-# ---------------------------------------------------------------------------
-# Dynamic prompt based on selected mode
-if st.session_state.selected_product == "Others (General Questions)":
-    input_prompt = "Ask any general financial question …"
-else:
-    input_prompt = "Ask about a financial product or process …"
-
-user_input = st.chat_input(input_prompt)
-
-if user_input:
-    if not st.session_state.selected_product:
-        st.warning(
-            "⚠️ Please select a financial product from the sidebar before asking a question."
-        )
-    else:
-        process_query(user_input)
+if __name__=="__main__":
+    main()

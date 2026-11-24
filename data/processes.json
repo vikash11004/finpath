@@ -1,0 +1,569 @@
+[
+  {
+    "title": "Open a savings account",
+    "category": "Accounts & KYC",
+    "terms": "opening new savings individual application documents",
+    "body": "Choose the account and its operating terms. Check balance requirements, service charges and whether the digital route fits your circumstances.\n\nPrepare an officially valid document for identity and address, and PAN or Form 60 as applicable. A passport, driving licence or voter ID can serve as an OVD. Check which equivalent electronic documents the bank accepts.\n\nComplete the application and identification with the bank. Record your nominee choice and retain the acknowledgement. Digital products can have narrower onboarding conditions than branch applications.",
+    "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/KYC09062025.pdf"
+  },
+  {
+    "title": "Update KYC or an address",
+    "category": "Accounts & KYC",
+    "terms": "rekyc re kyc update periodic address change identity documents",
+    "body": "Check the bank’s re-KYC notice through its own app, site or branch. If nothing has changed, ask which channels it accepts for a self-declaration.\n\nFor an address change, provide the new address and follow the bank’s verification process. For changes to identity information, prepare the relevant updated proof. Keep confirmation of the update.",
+    "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/KYC09062025.pdf"
+  },
+  {
+    "title": "Prepare for video KYC",
+    "category": "Accounts & KYC",
+    "terms": "vkyc vcip video verification camera identification failed call",
+    "body": "Start the video session from the bank’s official application. Check its device, location and document requirements. Have the originals specified by that bank and a working camera and microphone.\n\nComplete the live identity checks with the authorised officer. If the call drops, use the application’s resume option or ask the branch how to finish verification.",
+    "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/KYC09062025.pdf"
+  },
+  {
+    "title": "Open or convert a minor’s account",
+    "category": "Accounts & KYC",
+    "terms": "child guardian minor attaining majority student eighteenth birthday",
+    "body": "A natural or legal guardian can operate an eligible child’s savings or term deposit. Ask for the guardian KYC and proof of the child’s age and relationship. Independent operation depends on age and the bank’s policy.\n\nAt majority the bank obtains fresh operating instructions and a specimen signature. When a guardian operated the account, the new adult should confirm the balance and complete the bank’s formalities.",
+    "url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=12835"
+  },
+  {
+    "title": "Use a basic savings account",
+    "category": "Accounts & KYC",
+    "terms": "zero balance basic BSBDA minimum balance basic savings deposit",
+    "body": "Ask for the Basic Savings Bank Deposit Account by name and review the included deposit, withdrawal and payment facilities. This account provides basic banking without a minimum balance requirement.\n\nCheck the rules on holding another savings account with the same bank and the terms of any optional services before opening or converting.",
+    "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13173"
+  },
+  {
+    "title": "Apply for a Jan Dhan account",
+    "category": "Accounts & KYC",
+    "terms": "PMJDY bank mitra financial inclusion rupay overdraft",
+    "body": "An unbanked person can approach a branch or Bank Mitra outlet for a PMJDY basic savings account. Complete the applicable KYC and ask for the RuPay card and account details.\n\nCheck overdraft eligibility separately with the bank. Link the account to the relevant benefit programme if you intend to receive direct transfers.",
+    "url": "https://pmjdy.gov.in/scheme"
+  },
+  {
+    "title": "Open a business current account",
+    "category": "Accounts & KYC",
+    "terms": "current business firm sole proprietor partnership company HUF GST corporate account",
+    "body": "Identify the legal owner first. A proprietor, partnership and company use different document checklists. Prepare the entity’s constitution or business activity evidence, PAN where applicable, and the identities of authorised operators and beneficial owners.\n\nRecord who can sign, who may authorise online payments and what mandate or resolution grants that authority. Compare balance and transaction charges before submitting the application. The linked ICICI checklist is a worked example.",
+    "url": "https://www.icici.bank.in/business-banking/accounts/current-account/documentation"
+  },
+  {
+    "title": "Register or update a nomination",
+    "category": "Accounts & KYC",
+    "terms": "nominee nomination add change cancel joint succession death",
+    "body": "Ask for the nomination, variation or cancellation form for the deposit or locker. Verify holder details, nominee details and any guardian information for a minor nominee.\n\nObtain all signatures required for the holding pattern. Keep the acknowledgement and verify the nomination is recorded. A nomination directs the bank’s settlement process and does not settle every inheritance question.",
+    "url": "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=12901"
+  },
+  {
+    "title": "Reactivate an inoperative account",
+    "category": "Accounts & KYC",
+    "terms": "dormant inactive frozen activation no transactions two years",
+    "body": "A savings or current account with no customer-induced transactions for more than two years can become inoperative. Check the reason for restriction with the bank.\n\nSubmit the bank’s activation request and updated KYC. Ask about a non-home branch or video KYC option. Obtain confirmation before trying a payment. A legal freeze requires its own resolution.",
+    "url": "https://www.rbi.org.in/commonperson/images/FAME202426022024.pdf"
+  },
+  {
+    "title": "Trace an unclaimed deposit",
+    "category": "Accounts & KYC",
+    "terms": "UDGAM forgotten old account unclaimed deceased search",
+    "body": "Search the RBI UDGAM service using the depositor’s details and a participating bank. Use the identifiers requested by the portal to narrow the search.\n\nTake the result or reference to the bank that holds the deposit. That bank verifies the depositor or claimant and handles settlement. UDGAM enables the search.",
+    "url": "https://rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQonUDGAMPortal.pdf"
+  },
+  {
+    "title": "Close an account",
+    "category": "Accounts & KYC",
+    "terms": "closure savings current surrender cheque book balance close bank",
+    "body": "Check for linked instalments, standing instructions, pending cheques and liens. Arrange replacement payment instructions before closure.\n\nComplete the bank’s closure form with the required holders’ signatures and the destination of remaining funds. Follow the form’s instructions for unused cheques and cards. Retain the final statement and closure acknowledgement. The source is HDFC Bank’s form.",
+    "url": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/common-pdfs/pdf/closure-11.pdf"
+  },
+  {
+    "title": "Set up and use UPI",
+    "category": "Payments & transfers",
+    "terms": "upi bhim vpa qr pin register mobile transfer payment receive",
+    "body": "Use a participating UPI app with the mobile number registered to your bank account. Complete device verification, select the account and use the supported method to set its UPI PIN.\n\nTo pay, verify the recipient’s displayed name, UPI ID and amount before authorising. Receiving money does not require entering a UPI PIN. Keep the transaction reference.",
+    "url": "https://www.npci.org.in/what-we-do/upi/faqs"
+  },
+  {
+    "title": "Resolve a pending UPI payment",
+    "category": "Payments & transfers",
+    "terms": "upi stuck failed pending debited not credited wrong recipient dispute reversal",
+    "body": "Check transaction history and your bank statement before paying again. Record the reference, time, amount and recipient.\n\nUse the complaint option on the transaction in the app. Escalate unresolved cases to the relevant bank with the reference. If you approved payment to the wrong person, report it immediately and request assistance with recovery.",
+    "url": "https://www.npci.org.in/what-we-do/upi/faqs"
+  },
+  {
+    "title": "Send or trace an NEFT transfer",
+    "category": "Payments & transfers",
+    "terms": "neft beneficiary bank transfer batch UTR account IFSC reference return refund",
+    "body": "Confirm the beneficiary’s account number, name and IFSC. Select NEFT through the bank’s transfer service and verify the details before authorising.\n\nNEFT settles in batches throughout the day. Save the UTR. If the beneficiary does not receive the funds, ask the sending bank to trace the payment or identify a returned credit.",
+    "url": "https://www.rbi.org.in/scripts/FAQView.aspx?Id=60"
+  },
+  {
+    "title": "Use RTGS for a large transfer",
+    "category": "Payments & transfers",
+    "terms": "rtgs real time gross settlement minimum high value transfer UTR",
+    "body": "RTGS settles payments individually in real time. The RBI minimum transaction amount is ₹2 lakh. Check the sending bank’s channel limits.\n\nProvide the beneficiary’s account number, bank and IFSC. Confirm the details before sending because settlement is final. Save the UTR for any trace request.",
+    "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRTGS15102026.pdf"
+  },
+  {
+    "title": "Send money through IMPS",
+    "category": "Payments & transfers",
+    "terms": "imps instant payment MMID mobile account IFSC transfer",
+    "body": "Select IMPS in a participating bank’s supported channel. Use the beneficiary details requested for that route, such as account number and IFSC or mobile number and MMID.\n\nVerify the payee and amount, authorise and save the reference. Refer to your bank for its per-channel limits. For a disputed transfer use the transaction reference with the remitting bank.",
+    "url": "https://www.npci.org.in/product/IMPS"
+  },
+  {
+    "title": "Find the correct IFSC",
+    "category": "Payments & transfers",
+    "terms": "IFSC branch code MICR beneficiary changed merger",
+    "body": "Look up the beneficiary branch through its bank or the RBI’s NEFT branch information. The IFSC is an eleven-character branch identifier.\n\nConfirm the code against the payee’s current account details, especially after a branch merger or transfer. Avoid guessing a code from a similarly named branch.",
+    "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQNEFT20112026.pdf"
+  },
+  {
+    "title": "Set up or cancel an e-mandate",
+    "category": "Payments & transfers",
+    "terms": "nach recurring auto debit ECS UMRN mandate cancellation EMI",
+    "body": "Review the beneficiary, debit amount or ceiling, frequency and validity before authenticating the mandate. Keep its unique mandate reference number.\n\nFor an amendment or cancellation, identify the mandate by this reference and use the bank or collecting institution’s supported channel. Check confirmation and arrange an alternative payment if a bill or loan remains due.",
+    "url": "https://www.npci.org.in/what-we-do/nach/faqs/emandate-esign-variant/"
+  },
+  {
+    "title": "Deposit a cheque and handle a return",
+    "category": "Payments & transfers",
+    "terms": "CTS cheque clearing dishonoured bounced cheque return memo",
+    "body": "Check the payee name, date, amount in words and figures, and drawer signature. Submit through a supported deposit channel and retain the acknowledgement.\n\nCTS sends cheque images for clearing. If returned, obtain the return memo and reason before arranging correction, replacement or another payment.",
+    "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/CHEQUE07012026.pdf"
+  },
+  {
+    "title": "Confirm a cheque through Positive Pay",
+    "category": "Payments & transfers",
+    "terms": "positive pay PPS high value cheque drawer beneficiary",
+    "body": "Before presenting an eligible cheque, send the issuing bank its key details through the supported Positive Pay channel. Match the date, cheque number, amount and payee to the written instrument.\n\nKeep confirmation and verify the bank’s thresholds. A mismatch can delay clearing. SBI’s Positive Pay page describes its process.",
+    "url": "https://sbi.bank.in/web/personal-banking/information-services/positive-pay-system"
+  },
+  {
+    "title": "Stop an outstanding cheque",
+    "category": "Payments & transfers",
+    "terms": "stop payment lost cheque book leaf series cancellation",
+    "body": "Identify the account and cheque number or range. Use the bank’s stop-payment service promptly and save the acknowledgement.\n\nFor HDFC NetBanking, select the account’s cheque services and choose Stop Cheque Payment. Check whether the cheque has already been paid.",
+    "url": "https://www.hdfc.bank.in/need-help/net-banking-faqs"
+  },
+  {
+    "title": "Map an account for benefit payments",
+    "category": "Payments & transfers",
+    "terms": "DBT NPCI Aadhaar seeding mapper subsidy APB direct benefit transfer",
+    "body": "Give the receiving bank the consent and account details it requires for Aadhaar seeding. Ask it to confirm both its internal link and the NPCI mapper update.\n\nIf a benefit is missing, check the active destination bank and the scheme authority’s payment reference before assuming the transfer failed.",
+    "url": "https://www.npci.org.in/pdf/nach/notofied-document/aadhaar_payments_bridge_%28apb%29_system-sop_v3_0_1.pdf"
+  },
+  {
+    "title": "Replace or close a FASTag",
+    "category": "Payments & transfers",
+    "terms": "fastag NETC sold vehicle closure replacement toll refund",
+    "body": "Contact the tag issuer with the vehicle registration and tag details. Choose replacement for a damaged tag or closure when disposing of the vehicle.\n\nKeep the request reference, confirm tag status and check the issuer’s settlement process for any remaining balance.",
+    "url": "https://www.npci.org.in/PDF/netc/circular/2023/Implementation-of-NETC-FASTag-Closure-and-Replacement-Policy.pdf"
+  },
+  {
+    "title": "Check deposit insurance cover",
+    "category": "Deposits & savings",
+    "terms": "DICGC insured deposits coverage five lakh bank failure principal interest",
+    "body": "DICGC covers eligible deposits up to ₹5 lakh per depositor per insured bank in the same right and capacity, including principal and interest together.\n\nAdd balances across branches of that bank held in the same capacity. Apply the limit separately to eligible deposits at different insured banks. Check the DICGC guide for joint holdings and exclusions.",
+    "url": "https://www.dicgc.org.in/guide-to-deposit-insurance"
+  },
+  {
+    "title": "Build a recurring deposit",
+    "category": "Deposits & savings",
+    "terms": "RD recurring monthly instalments missed payment maturity",
+    "body": "Pick the monthly instalment and term. Arrange funding on each due date and check the account statement for missed instalments.\n\nAsk how delayed payments affect charges and maturity proceeds before closing early or changing the payment instruction. SBI’s RD page gives one bank’s terms.",
+    "url": "https://sbi.bank.in/web/yono/recuring-deposit"
+  },
+  {
+    "title": "Link savings to a sweep deposit",
+    "category": "Deposits & savings",
+    "terms": "auto sweep reverse sweep flexi multi option MOD savings plus",
+    "body": "A sweep facility transfers eligible balances above a threshold into linked term deposits. Review the trigger, deposit units and term before opting in.\n\nCheck how funds move back when the savings account needs money and how a partial break affects interest. SBI Savings Plus is an example.",
+    "url": "https://sbi.bank.in/web/personal-banking/accounts/saving-account/savings-plus-account"
+  },
+  {
+    "title": "Open and extend a PPF account",
+    "category": "Deposits & savings",
+    "terms": "public provident fund PPF fifteen years extend maturity small savings",
+    "body": "Apply at an authorised branch or post office with the account-opening form, KYC and initial contribution. Track deposits by financial year.\n\nAt maturity, review withdrawal and extension choices. Continuing with fresh contributions requires an election under the scheme. Check the scheme form and deadline before contributing.",
+    "url": "https://www.indiapost.gov.in/documents/offerings/schemesandservices/posb/PublicProvidentFundScheme2019English.pdf"
+  },
+  {
+    "title": "Open a Senior Citizens Savings Scheme account",
+    "category": "Deposits & savings",
+    "terms": "SCSS retired senior citizen quarterly interest small savings",
+    "body": "Check age or retirement-based eligibility, including timing conditions for retirees below the standard age. Apply through an authorised institution with proof of eligibility and deposit details.\n\nGive the destination for quarterly interest. Before withdrawing early or extending, check the applicable deduction or extension terms.",
+    "url": "https://www.indiapost.gov.in/documents/offerings/schemesandservices/posb/SeniorCitizensSavingsScheme2019English.pdf"
+  },
+  {
+    "title": "Read a loan Key Facts Statement",
+    "category": "Loans & credit",
+    "terms": "KFS APR EMI amortisation annual percentage rate charges processing fee compare loan",
+    "body": "Ask for the KFS before accepting a new retail or MSME term loan. Compare the APR, interest, disclosed fees, repayment schedule and total amount payable.\n\nCheck third-party charges collected by the lender and how a floating rate can affect repayment. Keep the KFS, sanction letter and signed agreement together.",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13140"
+  },
+  {
+    "title": "Prepare a personal loan application",
+    "category": "Loans & credit",
+    "terms": "unsecured personal loan salary salaried income proof eligibility rejected CIBIL",
+    "body": "Prepare identity and address evidence, salary slips or other accepted income proof, bank statements and details of existing repayments. Compare the documents against the lender’s list for your work status.\n\nThe lender evaluates income, debt and credit history. Correct inconsistencies before resubmission. Review the final KFS and repayment mandate before accepting. HDFC Bank publishes an example documentation guide.",
+    "url": "https://www.hdfc.bank.in/blogs/personal-loan/tips-to-fulfill-documentation-criteria-for-personal-loan"
+  },
+  {
+    "title": "Apply for a home loan",
+    "category": "Loans & credit",
+    "terms": "housing home property loan purchase construction appraisal sanction disbursement",
+    "body": "Prepare borrower KYC, income proof and the property file. For a purchase, ask which title chain, sale agreement, approvals and payment receipts the lender requires.\n\nThe lender checks repayment capacity and obtains legal and technical scrutiny of the property. Review the sanction conditions, own contribution, security documents and disbursement schedule before drawing funds.",
+    "url": "https://sbi.bank.in/webfiles/uploads/files/1356602766297_HOME_LOAN_MITC.pdf"
+  },
+  {
+    "title": "Finance a course of study",
+    "category": "Loans & credit",
+    "terms": "student education loan college admission co borrower tuition moratorium",
+    "body": "Gather admission evidence, course costs, academic records and the student’s and co-borrower’s financial documents. Ask which expenses, margin and security apply to the scheme.\n\nReview how interest accrues while studying and during any moratorium. Confirm the disbursement route to the institution and the repayment start date in the sanction letter.",
+    "url": "https://sbi.bank.in/webfiles/uploads/files/1297934849364_MITC_EDUCATION_LOAN.pdf"
+  },
+  {
+    "title": "Pledge ornaments for a gold loan",
+    "category": "Loans & credit",
+    "terms": "gold jewellery jewelry pledge valuation appraisal release",
+    "body": "Bring the eligible ornaments and the bank’s application and KYC documents to its designated branch. The bank appraises purity and eligible weight before deciding the advance.\n\nReview the recorded inventory, repayment structure and release conditions. Keep the pledge receipt and check the returned articles after repayment. SBI publishes a variant-specific checklist.",
+    "url": "https://sbi.bank.in/web/personal-banking/loans/gold-loan/personal-gold-loans"
+  },
+  {
+    "title": "Apply for a vehicle loan",
+    "category": "Loans & credit",
+    "terms": "car auto two wheeler vehicle invoice hypothecation loan",
+    "body": "Obtain the dealer’s quotation or proforma invoice. Prepare KYC, bank statements and the income evidence required for your employment type.\n\nConfirm the contribution, disbursement to the dealer and the lender’s security interest before delivery. Ask which registration and insurance documents must be returned to the lender.",
+    "url": "https://sbi.bank.in/webfiles/uploads/files/1327494947535_DOCUMENT_CHECK_LIST.pdf"
+  },
+  {
+    "title": "Arrange working capital finance",
+    "category": "Loans & credit",
+    "terms": "MSME business working capital cash credit overdraft stock inventory",
+    "body": "Explain the operating cycle and how much finance is needed for inventory or receivables. Prepare business records, financial statements and details of existing facilities.\n\nDiscuss how the bank sets the limit, monitors drawings and reviews the account. Confirm stock reporting, security and renewal requirements in the sanction.",
+    "url": "https://sbi.bank.in/documents/53471/263971/SBI%2B-%2BCPCR%2BBooklet%2B%28English%29_14.07.2025.pdf/0c820ebc-05f1-55e8-b065-1050d5b25936?t=1753164317645"
+  },
+  {
+    "title": "Apply for a Kisan Credit Card",
+    "category": "Loans & credit",
+    "terms": "agriculture crop farmer KCC tenant cultivator agricultural loan",
+    "body": "Approach the bank’s agriculture desk with identity evidence, cultivation details and applicable land or tenancy records. Describe crops, acreage and seasonal funding needs.\n\nAsk which borrower category applies and how the drawing limit, repayment dates and annual review work. SBI’s KCC page includes owner-cultivators and other eligible farming categories.",
+    "url": "https://sbi.bank.in/web/agri-rural/agriculture-banking/crop-loan/kisan-credit-card"
+  },
+  {
+    "title": "Check and correct a credit report",
+    "category": "Loans & credit",
+    "terms": "CIBIL bureau credit score report error dispute closed loan",
+    "body": "Request your free full credit report from a credit information company. An eligible individual can receive one from each company per calendar year.\n\nIdentify the specific account, lender, reporting date and incorrect field. File a dispute with the bureau or lender, retain the reference and compare the corrected report with your records.",
+    "url": "https://www.rbi.org.in/commonperson/images/FAME202426022024.pdf"
+  },
+  {
+    "title": "Collect documents after loan closure",
+    "category": "Loans & credit",
+    "terms": "foreclosure closure NOC no dues title deed original property documents lien release",
+    "body": "Ask the lender for the dated settlement figure. After payment, obtain the closure statement and acknowledgement and check the inventory of original documents.\n\nFor covered personal loans, RBI provides a 30-day period after full repayment or settlement for release of original property documents and removal of registered charges. Raise discrepancies with the lender in writing.",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13039"
+  },
+  {
+    "title": "Apply for and activate a credit card",
+    "category": "Cards & digital banking",
+    "terms": "credit card activation issuance MITC annual fee card limit eligibility",
+    "body": "Read the issuer’s most important terms, including fees, finance charges, billing cycle and repayment conditions. Complete its identity and eligibility checks.\n\nActivate the issued card through an approved channel, set the PIN and choose transaction controls. Review statements even when notifications are enabled.",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13155"
+  },
+  {
+    "title": "Read and repay a card bill",
+    "category": "Cards & digital banking",
+    "terms": "credit card bill minimum due MAD total outstanding grace interest late fee",
+    "body": "Check the statement date, due date, total due, minimum due and any disputed transactions. Pay using an issuer-approved method and allow for crediting time.\n\nPaying only the minimum can leave interest accruing and affect the interest-free period. Check that the issuer posted the payment. HDFC’s card policy describes the calculation for its cards.",
+    "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards-services/credit-card-policy.pdf"
+  },
+  {
+    "title": "Close a credit card",
+    "category": "Cards & digital banking",
+    "terms": "cancel credit card closure outstanding annual fee",
+    "body": "Check for outstanding charges, unbilled transactions, instalments and recurring payments. Move merchant subscriptions and settle legitimate dues.\n\nSubmit a closure request through the issuer’s supported route and keep the reference. Check the final confirmation and subsequent credit report.",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13155"
+  },
+  {
+    "title": "Set debit card usage limits",
+    "category": "Cards & digital banking",
+    "terms": "debit card limits ATM POS ecommerce contactless international enable disable",
+    "body": "Open card controls in the issuer’s official channel. Select the card and the transaction type, then set the domestic or international limit where offered.\n\nVerify confirmation and reduce temporary limits when no longer needed. ICICI’s FAQ explains which settings its debit card supports.",
+    "url": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-card-set-limit/set-limit-faqs"
+  },
+  {
+    "title": "Block a lost card",
+    "category": "Cards & digital banking",
+    "terms": "stolen lost debit card hotlist block reissue unauthorised unauthorized",
+    "body": "Block the card immediately through the issuer’s official app or emergency channel. For ICICI iMobile, use the debit card blocking option. Save the acknowledgement.\n\nReport any unfamiliar transactions separately and request a replacement through the bank. Keep the block time and transaction references.",
+    "url": "https://www.icici.bank.in/personal-banking/help/online-safe-banking/report-unauthorized-transaction"
+  },
+  {
+    "title": "Register for internet banking or reset access",
+    "category": "Cards & digital banking",
+    "terms": "netbanking internet mobile online password login forgot reset username registration",
+    "body": "Use the bank’s official retail banking page. Follow its new-user registration process or select password recovery for an existing login. Have access to your registered mobile and the required verification method.\n\nSBI separates login and profile passwords. Choose the matching recovery option. If verification cannot be completed, use the branch route.",
+    "url": "https://sbi.bank.in/web/faq-s/retail-internet-banking"
+  },
+  {
+    "title": "Download a bank statement or certificate",
+    "category": "Cards & digital banking",
+    "terms": "account statement e statement passbook interest certificate transaction PDF",
+    "body": "Sign in to the bank’s official channel. Choose the correct account and date range for a statement, or choose the separate certificate service for interest earned.\n\nCheck the account, period and opening and closing balances on the file. ICICI’s self-service page illustrates the statement and certificate choices for its customers.",
+    "url": "https://www.icici.bank.in/nri-banking/service-diy"
+  },
+  {
+    "title": "Change a registered mobile number",
+    "category": "Cards & digital banking",
+    "terms": "mobile number change SIM lost registered phone OTP change",
+    "body": "Use the bank’s approved mobile-number update process. SBI offers authenticated options for internet banking users. If access to the old number is lost, check the available ATM or branch route.\n\nConfirm the number change through the bank and verify alerts on the new number before relying on OTP-based services.",
+    "url": "https://sbi.bank.in/documents/136/1364568/MOBILE_NO_UPDATE.pdf"
+  },
+  {
+    "title": "Report financial fraud immediately",
+    "category": "Service & disputes",
+    "terms": "scam stolen money phishing fraud unauthorised unauthorized transaction 1930",
+    "body": "Contact your bank immediately through its official fraud channel. Ask it to block the affected instrument and record the disputed transactions.\n\nFor financial cyber fraud in India, call 1930 promptly or use the National Cyber Crime Reporting Portal. Preserve payment references, messages, screenshots and complaint acknowledgements.",
+    "url": "https://cybercrime.gov.in/uploadmedia/instructions_citizenreportingcyberfrauds.pdf"
+  },
+  {
+    "title": "Report a failed ATM withdrawal",
+    "category": "Service & disputes",
+    "terms": "ATM cash not dispensed debited failed withdrawal reversal compensation T+5",
+    "body": "Record the ATM ID, location, date, amount and transaction reference. Report the debit to your card-issuing bank and keep the complaint number.\n\nFor a failed domestic ATM withdrawal where cash was not dispensed, recredit is due within T+5 calendar days. Delays beyond this attract ₹100 per day under the RBI framework.",
+    "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQATM04072025.pdf"
+  },
+  {
+    "title": "Escalate a complaint to RBI",
+    "category": "Service & disputes",
+    "terms": "RBI ombudsman CMS grievance escalate bank complaint response 30 days",
+    "body": "First complain to the bank and keep proof of submission. If dissatisfied with its reply, you can approach the RBI Ombudsman for an eligible service deficiency.\n\nWith no reply, wait 30 days or the longer applicable RBI, NPCI or card-network period. Under the 2026 scheme, file within 90 days of that period ending or of the bank’s last communication, whichever is later.\n\nUse RBI CMS and include the bank reference, relevant dates, evidence, response and remedy sought. Keep the CMS number for tracking.",
+    "url": "https://rbi.org.in/scripts/FAQDisplay.aspx?Id=153"
+  },
+  {
+    "title": "Claim a deceased depositor’s balance",
+    "category": "Service & disputes",
+    "terms": "death nominee survivor deceased claim legal heir succession certificate",
+    "body": "Notify the bank and ask for the claim route matching the mandate: survivor, registered nominee or legal heirs. Gather the death certificate, claimant identity and the bank’s claim form.\n\nWithout a nominee or survivor mandate, the bank examines the applicable heir documentation. Ask for its written checklist and acknowledge receipt of every original submitted.",
+    "url": "https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=12901"
+  },
+  {
+    "title": "Rent and operate a bank locker",
+    "category": "Service & disputes",
+    "terms": "safe deposit locker rent agreement key access nomination waitlist",
+    "body": "Ask the branch about availability, its waiting list, annual rent and operating conditions. Complete KYC, sign the locker agreement and keep your copy.\n\nRecord the permitted operators and nomination. Report a lost key immediately. For surrender, remove the contents and obtain an acknowledgement for the returned key.",
+    "url": "https://www.rbi.org.in/scripts/NotificationPreVersion.aspx?Histid=286&id=13140"
+  },
+  {
+    "title": "Submit a pension life certificate",
+    "category": "Service & disputes",
+    "terms": "pensioner Jeevan Pramaan digital life certificate PPO biometric",
+    "body": "Check that your pension authority accepts Jeevan Pramaan and that you meet its conditions. Prepare your pension payment order, account details, Aadhaar and mobile information.\n\nComplete biometric authentication through a supported centre or application. Save the Pramaan ID and verify that the pension disbursing agency accepted the certificate.",
+    "url": "https://jeevanpramaan.gov.in/v2.0/misc/faq"
+  },
+  {
+    "title": "Request doorstep banking",
+    "category": "Service & disputes",
+    "terms": "senior citizen disability doorstep banking cash pickup accessibility",
+    "body": "Ask the bank which doorstep services cover your location and account. Confirm eligibility, booking channel, charges and per-request restrictions.\n\nBook through the official service, verify the assigned agent and keep the receipt. Canara’s doorstep page lists the services it supports.",
+    "url": "https://www.canarabank.bank.in/doorstep-banking"
+  },
+  {
+    "title": "Move an account to another branch",
+    "category": "Service & disputes",
+    "terms": "branch transfer account transfer home branch change",
+    "body": "Confirm the destination branch and the account to move. SBI allows eligible savings-account holders to request a branch transfer through retail internet banking.\n\nRetain the acknowledgement and confirm the new branch and IFSC before updating incoming payment instructions.",
+    "url": "https://sbi.bank.in/documents/53471/263971/12052026_Policy%2Bon%2BDepositors%2BRights%2Bversion%2B7.0.pdf/202192d7-3d17-5fe8-d314-cd180efb48d8?t=1778571575029"
+  },
+  {
+    "title": "Deposit cash using a machine",
+    "category": "Service & disputes",
+    "terms": "cash deposit machine CDM recycler rejected notes receipt",
+    "body": "At an eligible deposit machine, follow the card or supported cardless route and confirm the displayed account. Insert the accepted notes and compare the machine’s count with your deposit.\n\nKeep the receipt. If the machine retains cash without crediting it, record the terminal, time and amount and contact the bank. SBI describes its cash deposit machines in the source.",
+    "url": "https://sbi.bank.in/web/personal-banking/information-services/kyc-guidelines/cash-deposit-machines"
+  },
+  {
+    "title": "Choose an NRE, NRO or FCNR(B) account",
+    "category": "NRI & forex",
+    "terms": "NRI nonresident foreign income NRE NRO FCNR repatriation deposits",
+    "body": "NRE is a rupee account used for eligible overseas earnings. NRO is a rupee account that can receive eligible India-source income. FCNR(B) is a term deposit in a permitted foreign currency.\n\nCompare permitted credits and debits, currency exposure and repatriation conditions for the source of funds. Confirm the account and documentation with the authorised dealer before transferring.",
+    "url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf"
+  },
+  {
+    "title": "Update accounts when residency changes",
+    "category": "NRI & forex",
+    "terms": "becoming NRI moved abroad redesignate resident returning India",
+    "body": "Notify the bank when your residential status under FEMA changes. An existing resident account ordinarily needs redesignation as NRO when its holder becomes non-resident.\n\nOn returning to India to reside, ask the authorised dealer to redesignate eligible balances and review the treatment of foreign currency deposits. Provide updated residency and KYC information.",
+    "url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf"
+  },
+  {
+    "title": "Send an outward remittance",
+    "category": "NRI & forex",
+    "terms": "foreign exchange forex outward remittance LRS overseas tuition SWIFT A2",
+    "body": "Approach an authorised dealer with the purpose of payment, beneficiary and bank details. Check whether the transaction falls under LRS and prepare PAN, declarations and any evidence requested for the purpose.\n\nReview exchange rate, transfer fees, correspondent charges and tax collection where applicable before authorising. Retain the remittance advice and transfer reference.",
+    "url": "https://www.rbi.org.in/CommonPerson/english/scripts/FAQs.aspx?Id=1834"
+  },
+  {
+    "title": "Arrange an import letter of credit",
+    "category": "Business banking",
+    "terms": "LC documentary credit import exporter trade finance shipment",
+    "body": "Agree the commercial terms with the seller, including currency, shipment deadlines and required documents. Submit the LC application and supporting contract or invoice through the trade bank.\n\nReview the draft before issuance. Banks examine presented documents against the credit. An amendment or discrepancy needs explicit handling through the trade desk.",
+    "url": "https://www.icici.bank.in/business-banking/trade-solutions/letter-of-credit"
+  },
+  {
+    "title": "Request a bank guarantee",
+    "category": "Business banking",
+    "terms": "BG bank guarantee performance bid security beneficiary claim expiry",
+    "body": "Give the trade desk the underlying contract, beneficiary, wording, amount, expiry and claim period. Ask about the available facility, security and commission.\n\nReview the draft guarantee carefully before issuance. Track expiry, any amendment and the evidence needed for release. ICICI provides guarantee and deposit-backed facility request formats.",
+    "url": "https://www.icici.bank.in/business-banking/trade-solutions/getting-started/customer-request-letters"
+  },
+  {
+    "title": "Book a fixed deposit",
+    "category": "Deposits & savings",
+    "terms": "fixed deposit FD term tenure maturity payout FD booking",
+    "body": "A fixed deposit places a sum with a bank for an agreed term at the applicable booking rate. Choose whether interest should be paid periodically or with the principal at maturity.\n\nReview tenure, renewal instructions, nomination and conditions for withdrawing early. Keep the deposit advice. SBI’s fixed deposit page illustrates the payout options.",
+    "url": "https://sbi.bank.in/web/personal-banking/investments-deposits/deposits/fixed-deposit?inheritRedirect=true"
+  },
+  {
+    "title": "Borrow against a fixed deposit",
+    "category": "Deposits & savings",
+    "terms": "FD loan overdraft lien collateral fixed deposit OD",
+    "body": "Ask whether your deposit qualifies for an overdraft. The bank places a lien over the deposit and sets a drawing limit against its value.\n\nCompare the borrowing cost with the cost of breaking the deposit. Check how to repay and remove the lien before withdrawal. SBI describes its YONO facility.",
+    "url": "https://sbi.bank.in/web/yono/loan-against-fixed-deposit"
+  },
+  {
+    "title": "Check TDS declarations for deposit interest",
+    "category": "Deposits & savings",
+    "terms": "TDS tax interest 15G 15H Form 121 declaration tax deduction certificate",
+    "body": "Check the Income Tax Department’s form guidance for the tax year and confirm your eligibility before submitting a declaration to the bank. The form and eligibility depend on the applicable legislation.\n\nKeep the acknowledgement and reconcile interest and tax deducted against the bank’s certificate. A declaration affects withholding and does not itself exempt income.",
+    "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20forms-faq"
+  },
+  {
+    "title": "Manage a salary account after changing jobs",
+    "category": "Accounts & KYC",
+    "terms": "payroll salary account converted switch employer balance",
+    "body": "Ask whether the new employer has a salary arrangement with the bank and what is needed to relink payroll. Check the terms if salary stops arriving.\n\nFor HDFC Regular Salary Accounts, the published condition provides for conversion to Regular Savings after three months without salary credit. Check the resulting balance and charge schedule.",
+    "url": "https://www.hdfc.bank.in/salary-account/regular-salary-account"
+  },
+  {
+    "title": "Set up a joint savings mandate",
+    "category": "Accounts & KYC",
+    "terms": "joint holder operating instructions either survivor jointly add holder",
+    "body": "Prepare the KYC for each applicant and agree on the operating mandate. Check which holders can sign, use a card or operate through digital channels under that mandate.\n\nConfirm the recorded mode and nomination after opening. ICICI’s joint account page sets out facilities for different operating instructions.",
+    "url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/joint-saving-account"
+  },
+  {
+    "title": "Prepay or foreclose a loan",
+    "category": "Loans & credit",
+    "terms": "prepayment prepay part payment foreclosure penalty floating fixed business loan",
+    "body": "Ask for a dated payoff statement showing principal, accrued interest and any proposed charge. Identify whether the loan is fixed or floating, its purpose and its sanction or renewal date.\n\nRBI’s prepayment rules differentiate these situations. For covered floating-rate loans to individuals for non-business purposes, banks cannot levy a prepayment charge. Check your agreement and the applicable instructions before paying.",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13140"
+  },
+  {
+    "title": "Handle a floating-rate EMI reset",
+    "category": "Loans & credit",
+    "terms": "EMI increased benchmark floating interest reset tenure instalment amortisation",
+    "body": "When a benchmark changes, review the lender’s notice and the effect on your instalment and remaining tenure. Ask for the revised repayment schedule.\n\nDiscuss increasing the EMI, extending the term or a combination. Ask about part or full prepayment and the lender’s policy on switching to a fixed rate, including disclosed charges.",
+    "url": "https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRFIR10012025.pdf"
+  },
+  {
+    "title": "Pay and trace a Bharat Connect bill",
+    "category": "Payments & transfers",
+    "terms": "BBPS Bharat BillPay electricity utility bill payment consumer number biller receipt",
+    "body": "Choose the biller and enter its customer identifier. Check the fetched bill, billing period and amount before authorising the payment.\n\nKeep the Bharat Connect transaction reference from the receipt. If the biller has not posted the payment, raise a complaint using that reference before paying again.",
+    "url": "https://www.bharat-connect.com/assets/images/pages/brand-centre/media-kit/Bharat_Connect_Brand_Guidelines_11-09-24.pdf"
+  },
+  {
+    "title": "Withdraw cash through AePS",
+    "category": "Payments & transfers",
+    "terms": "Aadhaar enabled payment system micro ATM kiosk business correspondent biometric withdrawal",
+    "body": "At an authorised service point, select the account’s bank and the supported AePS service. Verify the requested amount before Aadhaar authentication.\n\nCount cash received and retain the transaction acknowledgement. If there is a debit without cash, contact the account-holding bank with the reference and service-point details.",
+    "url": "https://www.npci.org.in/uploads/Product_Booklet_Ae_PS_19_11_25_af3a163eb9.pdf"
+  },
+  {
+    "title": "Use a digital rupee wallet",
+    "category": "Payments & transfers",
+    "terms": "CBDC digital rupee e rupee wallet redeem load",
+    "body": "Use a participating provider’s e₹ wallet and complete its registration. Load digital rupees through the supported funding route.\n\nCheck the recipient and amount before paying. Use the wallet’s redemption option to move value back to the linked account. The RBI FAQ explains how holding e₹ differs from a bank deposit.",
+    "url": "https://rbi.org.in/SCRIPTs/FAQDisplay.aspx?Id=169"
+  },
+  {
+    "title": "Receive an international bank transfer",
+    "category": "NRI & forex",
+    "terms": "SWIFT inward wire remittance correspondent beneficiary currency purpose code",
+    "body": "Ask your receiving bank for the currency-specific inward wire instructions. Give the sender the exact beneficiary account, SWIFT and correspondent details required for that currency.\n\nRespond to the bank’s request for the remittance purpose and documents. Keep the sender’s reference and the bank’s credit advice for reconciliation.",
+    "url": "https://www.icici.bank.in/nri-banking/nriedge/nri-articles/sending-money-to-india-from-abroad-a-guide-for-nris"
+  },
+  {
+    "title": "Dispute an unauthorised electronic debit",
+    "category": "Service & disputes",
+    "terms": "unauthorized unauthorised fraudulent unrecognised unrecognized debit transaction freeze loss liability",
+    "body": "Notify the account-holding bank immediately through an official reporting channel. Ask for the affected payment access to be blocked and save the complaint acknowledgement and timestamp.\n\nLiability depends on the cause and reporting time. Preserve alerts and statements, ask for the bank’s written determination, and escalate if the claim remains unresolved.",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13140"
+  },
+  {
+    "title": "Open a current account for a sole proprietor",
+    "category": "Business banking",
+    "terms": "current account business sole proprietor GST registration activity evidence",
+    "body": "Prepare the proprietor’s individual KYC and evidence that the business operates in the firm’s name. Examples include registration or licensing documents and tax filings accepted under the KYC directions.\n\nAsk for the bank’s checklist for your activity and establishment. Align the trade name, business address and proprietor details across the application and evidence.",
+    "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141"
+  },
+  {
+    "title": "Open a company or partnership account",
+    "category": "Business banking",
+    "terms": "corporate company partnership LLP current account beneficial owner resolution deed authorised signatory",
+    "body": "For a company, prepare its incorporation and constitutional documents, PAN and the resolution or authority naming account operators. For a partnership, prepare the applicable registration and partnership documents.\n\nIdentify the controlling persons and authorised signatories. Supply their required KYC and specify the transaction mandate. Banks verify beneficial ownership as part of onboarding.",
+    "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141"
+  },
+  {
+    "title": "Apply for a MUDRA business loan",
+    "category": "Business banking",
+    "terms": "PMMY MUDRA Shishu Kishor Tarun Plus microenterprise working capital",
+    "body": "Identify the eligible income-generating business activity and the finance needed. Choose the appropriate PMMY category and approach a participating lender with a business plan, cost estimates, identity and business evidence.\n\nAsk the lender which additional documents it needs for your activity and category. Tarun Plus has prior borrowing and repayment conditions. Keep the application acknowledgement and review the sanction terms.",
+    "url": "https://www.financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy"
+  },
+  {
+    "title": "Check minimum balance and service charges",
+    "category": "Accounts & KYC",
+    "terms": "MAB AMB AQB minimum average balance shortfall fees account charges tariff schedule",
+    "body": "Identify the exact savings variant, branch category and effective date on the bank’s schedule. Check whether the balance test is monthly or quarterly and how the shortfall charge is assessed.\n\nIf a fee appears unexpectedly, request its calculation and the applicable notice or tariff. Keep the statement entry and bank response for a dispute.",
+    "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13140"
+  },
+  {
+    "title": "Open a restricted small account",
+    "category": "Accounts & KYC",
+    "terms": "small account without documents limited KYC no OVD opening restrictions",
+    "body": "An individual who cannot supply the usual identity documents can ask the bank about a small account under RBI KYC provisions. The bank must complete the prescribed opening formalities.\n\nConfirm the applicable caps on credits, withdrawals and balance, the period for which the account can operate and how to upgrade with full identification.",
+    "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13141"
+  },
+  {
+    "title": "Submit a loan application and track a decision",
+    "category": "Loans & credit",
+    "terms": "credit loan application acknowledgement rejected sanction documentation status",
+    "body": "Ask for the application checklist and a dated acknowledgement. Provide any additional evidence requested and retain a record of submission.\n\nReview the lender’s written terms, including security, pricing and repayment, before acceptance. Ask for a copy of the executed agreement and enclosures.",
+    "url": "https://www.rbi.org.in/commonman/Upload/English/Notification/PDFs/36102.pdf"
+  },
+  {
+    "title": "Apply for PM-Vidyalaxmi education finance",
+    "category": "Loans & credit",
+    "terms": "education student PM Vidyalaxmi eligible institution admission loan interest support",
+    "body": "Check whether the course and institution meet the scheme’s conditions. Prepare admission and cost details and review the education loan application route.\n\nLoan eligibility and interest support have separate conditions. Check family income evidence and the current scheme guidance before claiming a subsidy.",
+    "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/upload_document/Citizen_Charter_HE_2025.pdf"
+  },
+  {
+    "title": "Block a missing payment card",
+    "category": "Cards & digital banking",
+    "terms": "lost stolen debit credit card blocking hotlist replacement fraud",
+    "body": "Inform the card issuer immediately using an official blocking channel. Identify the affected card through the bank’s secure process and retain the time and reference of the report.\n\nCheck recent transactions, report any unauthorised debit separately, and verify that the card is blocked before applying for a replacement.",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300"
+  },
+  {
+    "title": "Access mobile and internet banking safely",
+    "category": "Cards & digital banking",
+    "terms": "internet net banking mobile app digital registration login credentials phishing OTP",
+    "body": "Reach the bank from its official website or its published app listing. Use the bank’s registration or reset service and keep your registered mobile available for verification.\n\nAvoid sharing a password, PIN or verification code with anyone. When a link or call claims access has been suspended, open the bank’s own channel independently.",
+    "url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf"
+  }
+]

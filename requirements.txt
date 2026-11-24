@@ -1,12 +1,1 @@
-# ──────────────────────────────────────────────
-# FinPath AI — Python Dependencies
-# ──────────────────────────────────────────────
-
-streamlit>=1.32.0
-langchain>=0.2.0
-langchain-community>=0.2.0
-faiss-cpu>=1.7.4
-sentence-transformers>=2.6.0
-python-dotenv>=1.0.0
-groq>=0.5.0
-huggingface-hub>=0.21.0
+# FinPath runs on Python 3.10+ using the standard library.

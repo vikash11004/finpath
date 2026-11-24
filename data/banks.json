@@ -1,0 +1,1576 @@
+[
+  {
+    "name": "State Bank of India",
+    "alias": "SBI",
+    "group": "Public",
+    "domain": "sbi.bank.in",
+    "rates": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "For SBI Insta Plus, use YONO and choose the video KYC savings route. Keep your PAN, Aadhaar and its registered mobile ready. At the booked time, reopen the application through Resume to meet the officer. The digital route is for eligible adult resident Indians born in India.",
+        "url": "https://sbi.bank.in/web/yono/insta-plus-savings-bank-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "For early renewal, ask SBI for the interest payable for the time the deposit actually ran and any applicable penalty. Record joint operating instructions when booking.",
+        "url": "https://sbi.bank.in/documents/53471/53742/22012026_Policy%2Bon%2BDepositors%2BRights.pdf/d0d2d834-5037-5431-36d1-9f1dd8f01d3a?t=1769074731204"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "For SBI’s home loan application, assemble identification, income evidence and the property file. Eligibility depends on a reliable income stream. Check application status separately from approval of the property.",
+        "url": "https://sbi.bank.in/hi/web/yono/blog/step-by-step-home-loan-process-plan-your-dream-home-with-sbi"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use SBI’s customer-care grievance and escalation page. Note the complaint number before contacting the next officer listed for your circle.",
+        "url": "https://sbi.bank.in/en/web/customer-care/grievance-redressal-and-escalation-mechanism"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Check SBI’s employee category and payroll conditions. The bank assesses net monthly income and existing EMI commitments. Prepare an officially valid document for identity and current address and ask for the income checklist for your category.",
+        "url": "https://sbi.bank.in/web/faq-s/faq-personal-loan?p_l_back_url=https%3A%2F%2Fsbi.bank.in%2Fweb%2Ffaq-s%2Ffaq-centralized-pension-processing%3Fp_p_id%3Dcom_liferay_portal_search_web_portlet_SearchPortlet%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_portal_search_web_portlet_SearchPortlet_cur%3D88%26_com_liferay_portal_search_web_portlet_SearchPortlet_mvcPath%3D%252Fsearch.jsp%26_com_liferay_portal_search_web_portlet_SearchPortlet_keywords%3DBasic%2BSavings%2BBank%2BDeposit%2BAccount%26_com_liferay_portal_search_web_portlet_SearchPortlet_searchPrimaryKeys%3D%26_com_liferay_portal_search_web_portlet_SearchPortlet_formDate%3D1681992966416%26_com_liferay_portal_search_web_portlet_SearchPortlet_scope%3Deverything%26_com_liferay_portal_search_web_portlet_SearchPortlet_format%3D%26_com_liferay_portal_search_web_portlet_SearchPortlet_delta%3D5%26_com_liferay_portal_search_web_portlet_SearchPortlet_resetCur%3Dfalse%26_com_liferay_portal_search_web_portlet_SearchPortlet_useAdvancedSearchSyntax%3Dfalse"
+      }
+    ]
+  },
+  {
+    "name": "Bank of Baroda",
+    "alias": "BoB",
+    "group": "Public",
+    "domain": "bankofbaroda.bank.in",
+    "rates": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Start the online savings application on Bank of Baroda’s video KYC page from a phone, tablet or computer with a camera. Complete the verification session before activating bob World for mobile banking.",
+        "url": "https://bankofbaroda.bank.in/accounts/saving-accounts/online-savings-account-using-video-kyc"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Choose the payout or renewal instruction at booking. For payment on maturity, the bank describes submitting a closure request at a branch. Check the renewal period for your product.",
+        "url": "https://bankofbaroda.bank.in/accounts/term-deposit/fixed-deposit"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Use BoB’s housing loan checklist for the applicant’s employment type. Alongside the property and identity file, salaried and self-employed applicants need different income evidence.",
+        "url": "https://bankofbaroda.bank.in/banking-mantra/loans-borrowings/articles/documents-required-for-home-loan"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use the online SPGRS complaint facility. Keep the tracker number and refer to it at the next escalation level if the reply is unsatisfactory.",
+        "url": "https://bankofbaroda.bank.in/customer-support/grievance-redressal"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Bank of Baroda evaluates occupation, the account relationship, income and credit history. Check its applicant category and document list before submitting the personal loan application.",
+        "url": "https://bankofbaroda.bank.in/loans/personal-loan"
+      }
+    ]
+  },
+  {
+    "name": "Bank of India",
+    "alias": "BOI",
+    "group": "Public",
+    "domain": "bankofindia.bank.in",
+    "rates": "https://bankofindia.bank.in/interest-rate/rupee-term-deposit-rate",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "BOI’s deposit policy describes a paperless savings application through its digital account-opening service and BOI Mobile. Complete the identification stage and wait for the bank’s KYC check before treating the account as operational.",
+        "url": "https://bankofindia.bank.in/documents/20121/25744421/Deposit-Policy-2024-25-Revised.pdf"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "For a periodic interest payout, record the receiving savings account. Check BOI’s withdrawal and maturity section before requesting early payment or renewal.",
+        "url": "https://bankofindia.bank.in/term-deposits/fixed-or-short-term-deposit"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Under BOI Star Smart, a close relative’s income may be considered as co-applicant. Prepare salary and tax records or business accounts and tax returns as appropriate.",
+        "url": "https://bankofindia.bank.in/home-loan/star-smart"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Find the nodal officer for the office handling your branch. Include the earlier complaint tracking number when escalating.",
+        "url": "https://bankofindia.bank.in/nodal-officers"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "For BOI Star Personal Loan, select the documents section. Salaried applicants can prepare six months of payslips and a year’s Form 16 or income tax return. Self-employed applicants follow the business-income checklist.",
+        "url": "https://bankofindia.bank.in/personal-loan/star-personal-loan"
+      }
+    ]
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "alias": "BoM",
+    "group": "Public",
+    "domain": "bankofmaharashtra.bank.in",
+    "rates": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Use the bank’s video KYC savings portal with a smartphone or laptop. Have Aadhaar, PAN and your signature ready before connecting to the officer.",
+        "url": "https://vkyc.bankofmaharashtra.bank.in/"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "If switching an existing deposit into a longer one, compare the proposed term with the original remaining term. The bank’s early renewal conditions depend on that comparison.",
+        "url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/8fbbcae0-9a8a-433e-bf24-7e0812d11828.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Prepare PAN, identity and address evidence, recent payslips and the property file. For a converted plot, check the checklist for relevant land-use permission.",
+        "url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/5d4f0e7f-c052-4f4d-bf41-c01537ebcf49.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Start at the branch. If it remains unresolved, approach the Zonal Office Nodal Officer with the branch’s acknowledgement and response.",
+        "url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/43fb08b7-5063-4476-97ae-7d7c451688ee.pdf"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "The Maha Bank Personal Loan Scheme groups salaried applicants by employer and salary-account arrangement. Confirm your category, employment status and any undertaking required from the employer.",
+        "url": "https://bankofmaharashtra.bank.in/personal-loan-for-salaried-customers"
+      }
+    ]
+  },
+  {
+    "name": "Canara Bank",
+    "alias": "Canara",
+    "group": "Public",
+    "domain": "canarabank.bank.in",
+    "rates": "https://www.canarabank.bank.in/pages/deposit-interest-rates",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "On Canara Bank’s video portal select the savings-account option. The other service on the same screen issues a life certificate to pensioners.",
+        "url": "https://videokyclc.canarabank.bank.in/"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Check the premature closure terms on Canara’s fixed deposit page before booking. The amount paid on an early exit can differ from the maturity illustration.",
+        "url": "https://www.canarabank.bank.in/fixed-deposit"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Canara’s housing checklist covers the application, photographs, salary certificate/Form 16 and property papers. Depending on the title, it can require an encumbrance certificate, tax receipt and mortgage permission.",
+        "url": "https://csis.canarabank.bank.in/retail/Documents/HL%20Documents%20Required.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Ask for the CPGRS reference when Canara records the complaint. Keep the record if the matter moves from the branch to the controlling office.",
+        "url": "https://www.canarabank.bank.in/documents/d/guest/grievance-redressal-policy-fy-2026-27"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Canara’s personal loan checklist asks for identity and address evidence. Salaried applicants should prepare salary certification and Form 16 or an income tax return.",
+        "url": "https://csis.canarabank.bank.in/retail/Documents/PL%20Documents%20Required.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Central Bank of India",
+    "alias": "CBI",
+    "group": "Public",
+    "domain": "centralbank.bank.in",
+    "rates": "https://www.centralbank.bank.in/en/interest-rates-on-deposit",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Use the Instant Savings Bank Account video KYC service. Read its eligibility questions before starting, especially if you already hold an account. After onboarding, Cent Mobile provides mobile access.",
+        "url": "https://centralbank.bank.in/sb-account-vkyc/view/"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Enter your maturity instruction when opening a Central Bank FDR. Renewal can be automatic when instructed. Early payment follows the applicable deposit rules.",
+        "url": "https://centralbank.bank.in/en/fdr"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "The housing application asks for salary evidence and other income as well as the papers establishing title. Identify each supporting document on the application.",
+        "url": "https://centralbank.bank.in/sites/default/files/upload/DHFS_Application.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use the customer complaint booking portal and save the docket number. Attach the transaction date and a description of the resolution you seek.",
+        "url": "https://icc.centralbank.bank.in/cucms_cboi/docket/srbooking/srbooking/"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Central Bank’s scheme applies different service and salary-account conditions according to the employer. Check whether your permanent or confirmed employment and salary routing satisfy the listed category.",
+        "url": "https://centralbank.bank.in/en/node/420"
+      }
+    ]
+  },
+  {
+    "name": "Indian Bank",
+    "alias": "Indian Bank",
+    "group": "Public",
+    "domain": "indianbank.bank.in",
+    "rates": "https://indianbank.bank.in/en/web/guest/deposit-rates",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Start through Indian Bank’s online video KYC page or the IndSMART app. Enter the application details and complete the live customer identification session.",
+        "url": "https://indianbank.bank.in/en/open-online-account-with-video-based-customer-identification-process"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Specify how Indian Bank should dispose of the maturity proceeds when placing a term deposit. Check the product conditions separately for recurring and fixed deposits.",
+        "url": "https://indianbank.bank.in/en/terms-and-conditions-term-deposit-account"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Indian Bank asks for applicant identity, address, income, statements, photographs and property documents. Its final offer depends on the borrower and prevailing terms.",
+        "url": "https://indianbank.bank.in/en/home-loan"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Lodge the complaint with the branch and retain its reference. The bank’s escalation flow identifies the Principal Nodal Officer for unresolved grievances.",
+        "url": "https://indianbank.bank.in/documents/d/guest/customer-grievance-redressal-process-flow"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Indian Bank lists an IB Clean Loan for salaried customers. Verify the applicable permanent-employment and service conditions before comparing the sanction amount and repayment term.",
+        "url": "https://indianbank.bank.in/en/web/guest/personal-loan"
+      }
+    ]
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "alias": "IOB",
+    "group": "Public",
+    "domain": "iob.bank.in",
+    "rates": "https://www.iob.bank.in/en/retail-deposit-interest-rates-domestic-nro-and-nre",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Open IOB’s savings page, compare its deposit schemes and use the VKYC link to begin an eligible online application.",
+        "url": "https://www.iob.bank.in/en/web/guest/savings-bank"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "IOB’s non-callable retail deposit restricts early withdrawal to stated exceptions. Check that you can leave the funds invested before selecting this variant.",
+        "url": "https://www.iob.bank.in/en/IOB-Non-Callable-Retail-Term-Deposit"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "IOB describes a provisional sanction before the property is finalised. For salaried applicants it lists tax returns or recent payslips as evidence. Confirm the property approval separately.",
+        "url": "https://www.iob.bank.in/en/faq-on-housing-loan"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use IOB’s grievance redressal page to identify the appropriate escalation level. Include the branch, service request and prior replies.",
+        "url": "https://www.iob.bank.in/en/Grievances-Redressal-mechanism"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "IOB’s personal loan FAQ asks for regular income and explains how employer category and gross salary affect eligibility. Gather salary evidence and confirm the specific category with the bank.",
+        "url": "https://www.iob.bank.in/en/faqs-on-personal-loan"
+      }
+    ]
+  },
+  {
+    "name": "Punjab National Bank",
+    "alias": "PNB",
+    "group": "Public",
+    "domain": "pnb.bank.in",
+    "rates": "https://www.pnb.bank.in/Interest-Rates-Deposit.html",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Open PNB’s online savings portal with access to the mobile registered with Aadhaar. Prepare a sheet of white paper and a blue or black pen so you can sign during video verification.",
+        "url": "https://onlinesavings.pnb.bank.in/"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Give PNB a maturity instruction at opening. Choose credit to an account, the available payment route, or renewal, and specify the renewal period.",
+        "url": "https://pnb.bank.in/downloadprocess.aspx?fid=2hbzN2yJdDpKZHti6Q5P+Q%3D%3D"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Use PNB’s checklist for the type of purchase, including builder or housing society transactions. Ask the employer for a salary certificate showing gross and net pay.",
+        "url": "https://www.pnb.bank.in/checklist.html"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use PNB’s Lodge Complaint service to record the issue. Retain the acknowledgement so further correspondence can be tied to the original complaint.",
+        "url": "https://pnb.bank.in/Lodge-Complaint.HTML"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Use PNB’s document checklist for your loan and employment category. For salaried applicants, use statements from the account receiving the salary credit.",
+        "url": "https://www.pnb.bank.in/checklist.html"
+      }
+    ]
+  },
+  {
+    "name": "Punjab & Sind Bank",
+    "alias": "PSB",
+    "group": "Public",
+    "domain": "punjabandsind.bank.in",
+    "rates": "https://www.punjabandsind.bank.in/content/interestdom",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Begin the bank’s VKYC application while physically present in India. Use a supported browser and camera so the officer can verify your documents and record your signature.",
+        "url": "https://www.punjabandsind.bank.in/content/vkyc"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Review the auto-renewal clause on the deposit form. If you want payment instead, submit instructions before maturity using the account’s operating mandate.",
+        "url": "https://punjabandsind.bank.in/system/uploads/document/2150_2025111814345024096.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "PSB asks salaried borrowers for salary certificates and employment details. Pensioners can supply the pension payment order where applicable. Match the property file to the purchase type.",
+        "url": "https://punjabandsind.bank.in/document/MSME/housing_Appl_form.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Follow the bank’s handling-complaints procedure. Record the branch’s response and refer unresolved service grievances to the named grievance authority.",
+        "url": "https://www.punjabandsind.bank.in/content/handling-complaints"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "PSB’s checklist asks for a signed application, salary records and a statement of assets and liabilities. Include family income evidence only where it is relevant to the application.",
+        "url": "https://punjabandsind.bank.in/document/Check_List_Document_Required.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Union Bank of India",
+    "alias": "Union Bank",
+    "group": "Public",
+    "domain": "unionbankofindia.bank.in",
+    "rates": "https://www.unionbankofindia.bank.in/en/details/rate-of-interest",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "On Union Bank’s site open Digital Banking, then Self Service Banking and Online Account Opening. Select Saving Account to enter the application.",
+        "url": "https://www.unionbankofindia.bank.in/en/details/saving-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Tell Union Bank at booking whether to credit the maturity proceeds or renew the deposit. Ask for the current early closure terms before changing the tenure.",
+        "url": "https://www.unionbankofindia.bank.in/pdf/dep-policy-circular-2023-24.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Supply the completed application and KYC for each borrower and applicable guarantor. Union Bank lists recent salary slips, Form 16 or tax returns and proof of additional income.",
+        "url": "https://www.unionbankofindia.bank.in/en/details/home-loan-documents-required"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Submit the grievance at the branch or through the bank’s designated complaint channel. Quote the original reference when contacting the regional or zonal office.",
+        "url": "https://www.unionbankofindia.bank.in/pdf/grievance-redressal-and-customer-relations-policy-2025-26.pdf"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Union Bank asks for a signed application and credit information. Its salaried checklist includes two years of tax returns or Form 16 and three recent salary slips.",
+        "url": "https://www.unionbankofindia.bank.in/en/details/personal-loan-documents-required"
+      }
+    ]
+  },
+  {
+    "name": "UCO Bank",
+    "alias": "UCO",
+    "group": "Public",
+    "domain": "uco.bank.in",
+    "rates": "https://www.uco.bank.in/en/web/guest/interest-rates-on-deposit-schemes",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Choose UCO’s video KYC option for an eligible account. Keep the application mobile number active and complete a live identification call with the bank official.",
+        "url": "https://uco.bank.in/en/web/guest/video-kyc1"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Check whether the UCO deposit is callable. Non-callable variants restrict early payment to specific events in the deposit policy.",
+        "url": "https://www.uco.bank.in/documents/d/guest/deposit-policy-2025-26"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "UCO’s charter separates retail loan schemes. Check the scheme row for income evidence from both applicants and property records needed as security.",
+        "url": "https://uco.bank.in/citizen-s-charter"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Select a complaint channel on the grievance page. If the first response is inadequate, use the published escalation matrix to contact the zonal nodal officer.",
+        "url": "https://uco.bank.in/grievance-redressel"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Find UCO Cash in the retail schemes table in UCO’s Citizen’s Charter. Match the documents and processing conditions to that scheme before applying.",
+        "url": "https://uco.bank.in/citizen-s-charter"
+      }
+    ]
+  },
+  {
+    "name": "HDFC Bank",
+    "alias": "HDFC",
+    "group": "Private",
+    "domain": "hdfc.bank.in",
+    "rates": "https://www.hdfc.bank.in/interest-rates",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Select Regular Savings on HDFC Bank’s site and check its eligibility and balance conditions. For the Aadhaar digital route, complete the application and finish video KYC.",
+        "url": "https://www.hdfc.bank.in/savings-account/regular-savings-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "For an HDFC deposit payout by NEFT, use the beneficiary details required on the form and check the first-holder condition. Obtain the required joint instructions for early withdrawal.",
+        "url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/deposits/deposits-services/pdfs/deposits-services-pdf-1.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "HDFC Bank’s online salaried application collects borrower, loan and property details. Prepare recent salary slips and evidence for variable income before the review stage.",
+        "url": "https://appln.hdfc.bank.in/loanapplication/instructions.php"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Start in the Lodge a Complaint, Query or Request section. Use the grievance escalation matrix for your product and quote the earlier request number.",
+        "url": "https://www.hdfc.bank.in/need-help/grievance-redressal"
+      }
+    ]
+  },
+  {
+    "name": "ICICI Bank",
+    "alias": "ICICI",
+    "group": "Private",
+    "domain": "icici.bank.in",
+    "rates": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Use ICICI Bank’s savings documentation list for your applicant type. In a joint application, prepare identification for every holder. Match names and addresses before submitting.",
+        "url": "https://www.icici.bank.in/personal-banking/accounts/savings-account/documentation"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Choose payout frequency and maturity instructions for the ICICI deposit. With renewal enabled, the new deposit uses the prevailing rate at renewal.",
+        "url": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/terms-and-conditions"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "ICICI reviews age, income, outstanding obligations, credit history and property value. Salaried applicants can prepare recent payslips and Form 16. Use Track My Loan for status.",
+        "url": "https://www.icici.bank.in/personal-banking/loans/home-loan/faqs"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use Raise a Complaint and keep the initial reference. For an unsatisfactory first-level response, the portal identifies Head of Customer Service Quality and the next escalation level.",
+        "url": "https://nli.icici.bank.in/NewRetailWeb/complaint.htm"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "ICICI’s unsecured personal loan is available to eligible salaried and self-employed applicants with regular income. Review existing debt and credit history and submit the product-specific identity and income evidence.",
+        "url": "https://www.icici.bank.in/personal-banking/loans/personal-loan/personal-loans-faqs"
+      }
+    ]
+  },
+  {
+    "name": "Axis Bank",
+    "alias": "Axis",
+    "group": "Private",
+    "domain": "axis.bank.in",
+    "rates": "https://www.axis.bank.in/deposits/fixed-deposits/fd-interest-rates",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Choose an Axis digital savings variant and check its balance and card terms. Apply on the bank site with a camera-enabled device for video KYC. Use the official open mobile app for subsequent access.",
+        "url": "https://www.axis.bank.in/accounts/digital-savings-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Use Axis Bank’s FD/RD terms to check early withdrawal and maturity instructions for the specific deposit. Verify the instruction on the booking advice before maturity.",
+        "url": "https://www.axis.bank.in/mailers/TnC/Axis-FD-RD-T-C.html"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Axis checks borrower documents and appraises the property before disbursement. Salaried applicants should assemble payslips, Form 16, account statements and KYC.",
+        "url": "https://www.axis.bank.in/loans/home-loan"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Register a Level 1 complaint through Contact Us. Escalate to the Nodal Officer with the prior case reference if unresolved.",
+        "url": "https://www.axis.bank.in/contact-us"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Use Axis Bank’s personal loan eligibility and documentation page for the relevant employment category. Prepare the accepted KYC evidence and proof of repayment capacity before applying for an unsecured loan.",
+        "url": "https://www.axis.bank.in/loans/personal-loan/eligibility-documentations"
+      }
+    ]
+  },
+  {
+    "name": "Kotak Mahindra Bank",
+    "alias": "Kotak",
+    "group": "Private",
+    "domain": "kotak.bank.in",
+    "rates": "https://www.kotak.bank.in/en/rates/interest-rates.html",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Choose the digital savings product on Kotak’s website, check the eligibility section, and start Apply Now. Have the listed documents ready for the video KYC session.",
+        "url": "https://www.kotak.bank.in/en/personal-banking/accounts/savings-account/digital-savings-account.html"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Kotak allows full or partial early withdrawal for eligible deposits. Review its closure instructions and the effect of the original and completed tenures on interest.",
+        "url": "https://www.kotak.bank.in/en/help-center/fixed-deposit-and-recurring-deposit/open-fd-rd-features/q224.html"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "For a joint Kotak home loan, each applicant supplies a complete document set. Choose salary slips and Form 16 or business financials and returns according to employment type.",
+        "url": "https://www.kotak.bank.in/en/personal-banking/loans/home-loan/required-documents.html"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Select personal banking under grievance redressal and start at Level 1. Keep the acknowledgement before moving to the next level.",
+        "url": "https://www.kotak.bank.in/en/customer-service/grievance-redressal/personal-banking/level-1.html"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Kotak’s personal loan checklist asks salaried employees for recent bank statements showing income and corresponding salary slips. Match the salary credits and employment details before submission.",
+        "url": "https://www.kotak.bank.in/en/personal-banking/loans/personal-loan/required-documents.html"
+      }
+    ]
+  },
+  {
+    "name": "IDFC FIRST Bank",
+    "alias": "IDFC",
+    "group": "Private",
+    "domain": "idfcfirst.bank.in",
+    "rates": "https://www.idfcfirst.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Start the IDFC FIRST digital savings application while physically in India. The online route uses Aadhaar verification followed by a video check. Select the account variant before accepting its balance conditions.",
+        "url": "https://www.idfcfirst.bank.in/personal-banking/accounts/savings-account/digital-savings-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Choose the interest payout option and record a maturity instruction. IDFC FIRST’s terms describe the renewal treatment if no special instruction is provided.",
+        "url": "https://www.idfcfirst.bank.in/content/dam/IDFCFirstBank/PDF/IDFC-FIRST-Bank-General-Terms-and-Conditions.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "IDFC FIRST requests recent payslips or a salary certificate. If a bonus contributes to eligibility, it asks for supporting tax records. Prepare the property documents separately.",
+        "url": "https://www.idfcfirst.bank.in/personal-banking/loans/home-loan/documents-required-for-home-loan"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Track the existing service request on the bank’s tracker. If the reply is unsatisfactory, use the published regional or nodal officer route.",
+        "url": "https://www.idfcfirst.bank.in/customer-care-sr/track-service-request"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "IDFC FIRST lists acceptable identity and address evidence and describes account aggregator or statement-based verification. Check which proof applies to your address and application channel.",
+        "url": "https://www.idfcfirst.bank.in/personal-banking/loans/personal-loan/documentation"
+      }
+    ]
+  },
+  {
+    "name": "IndusInd Bank",
+    "alias": "IndusInd",
+    "group": "Private",
+    "domain": "indusind.bank.in",
+    "rates": "https://www.indusind.bank.in/in/en/personal/fixed-deposit-interest-rate.html",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Enter the account details on the IndusInd savings application and follow its funding and identification prompts. Keep the physical PAN card with you for the video check.",
+        "url": "https://www.indusind.bank.in/in/en/personal/accounts/saving-account.html"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "If the IndusInd deposit secures another facility, arrange for the lien to be cleared before requesting premature payment. Verify the account for maturity credit.",
+        "url": "https://www.indusind.bank.in/content/dam/indusind-corporate/fixed-deposits/Deposit-Accounts-TnC.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "IndusInd distinguishes salary evidence from business returns and audited accounts. After sanction, provide the documents for the property being purchased.",
+        "url": "https://www.indusind.bank.in/in/en/personal/loans/home-loan.html"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Refer to IndusInd’s grievance flowchart for the portal and subsequent nodal officer levels. Supply the original complaint and response during escalation.",
+        "url": "https://www.indusind.bank.in/content/dam/regulatoryDisclosure/grievanceRedressal/GrievanceRedressalMechanism-flowchart.pdf"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "For an offline IndusInd personal loan application, prepare copies of identity and address proofs, income proof and statements showing salary credits. Check the eligibility section for your employment type.",
+        "url": "https://www.indusind.bank.in/in/en/personal/loans/personal-loan.html"
+      }
+    ]
+  },
+  {
+    "name": "Federal Bank",
+    "alias": "Federal",
+    "group": "Private",
+    "domain": "federal.bank.in",
+    "rates": "https://www.federal.bank.in/deposit-rate?_InterestRateUser_WAR_InterestRateUserportlet_cmd=exportToGuestPDF&p_p_resource_id=exportAction",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Federal Bank’s video account opening uses OTP-based e-KYC followed by a live interaction with a bank official. Complete both stages through an approved channel.",
+        "url": "https://www.federal.bank.in/documents/10180/45777/POLICY%2BON%2BBANK%2BDEPOSITS%2B-%2B17-03-2026.pdf/a4f2cb0a-0270-ed96-bc0a-5dc94bdb343f?t=1778908769382"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "For early closure followed by reinvestment, ask Federal Bank for the rate on the new deposit and the interest payable on the old one.",
+        "url": "https://www.federal.bank.in/documents/10180/45777/POLICY%2BON%2BBANK%2BDEPOSITS%2B-%2B17-03-2026.pdf/a4f2cb0a-0270-ed96-bc0a-5dc94bdb343f?t=1778908769382"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Federal Bank lists separate checklists for resident salaried borrowers and property documents. Prepare photos for the applicant and co-obligant and recent salary evidence.",
+        "url": "https://www.federal.bank.in/-/list-of-documents-required-for-housing-loans"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use Federal Bank’s customer grievance form or customer care. Its escalation matrix identifies the nodal route and a separate route for credit-card grievances.",
+        "url": "https://www.federal.bank.in/documents/d/guest/complaint-form-updated-april-2026_final-pdf"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "Federal Bank’s checklist includes a signed application, photographs, identity and address evidence, salary certification or recent payslips and supporting tax records.",
+        "url": "https://www.federal.bank.in/personal-loan-documents-required"
+      }
+    ]
+  },
+  {
+    "name": "YES BANK",
+    "alias": "Yes Bank",
+    "group": "Private",
+    "domain": "yes.bank.in",
+    "rates": "https://www.yes.bank.in/personal-banking/yes-individual/deposits/fixed-deposit",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Use the YES BANK digital savings application from within India. Check the selected variant’s eligibility and document list before beginning the video identification session.",
+        "url": "https://www.yes.bank.in/blogs/savings-account/open-yes-bank-digital-savings-account-instantly-with-video-kyc"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Review the YES Insta FD page for online booking. Check the selected tenure and payout arrangement before confirming the deposit.",
+        "url": "https://www.yes.bank.in/personal-banking/yes-individual/deposits/fixed-deposit/yes-insta-fd"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "YES BANK’s home loan checklist separates salaried and self-employed evidence. Start with the application, photograph, ID, address and signature evidence for your category.",
+        "url": "https://www.yes.bank.in/content/published/api/v1.1/assets/CONT22C59B50D8B54F6098D06F0F92B8D15A/native/yesbank_homeloan_document_checklist.pdf?channelToken=21f7ccfa2fc3401091938f541a6f8f2a&download=false"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use YES BANK’s complaint form and choose the product concerned. Save the submitted reference and the bank’s reply for any escalation.",
+        "url": "https://yesorigins.yes.bank.in/ords/r/yesorigins/complaint-form/main"
+      },
+      {
+        "title": "Apply for a personal loan",
+        "category": "Loans & credit",
+        "terms": "personal loan unsecured salaried salary income eligibility application documents",
+        "body": "YES BANK’s eligibility page sets different criteria for applicant profiles. Check the current salaried income condition and supply evidence of income before requesting an offer.",
+        "url": "https://www.yes.bank.in/sites/yesbank/personal-banking/loans/personal-loan/eligibility-criteria"
+      }
+    ]
+  },
+  {
+    "name": "IDBI Bank",
+    "alias": "IDBI",
+    "group": "Private",
+    "domain": "idbi.bank.in",
+    "rates": "https://www.idbi.bank.in/interest-rates.aspx",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Use IDBI’s Video Account Opening page and check its displayed service hours before applying. Its How to Apply section and downloadable FAQ explain the steps.",
+        "url": "https://www.idbi.bank.in/vkyc.aspx"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Specify at booking whether IDBI should close the deposit on maturity or renew it for a further period. Check any early exit restriction for the chosen product.",
+        "url": "https://www.idbi.bank.in/pdf/Model-Deposit-Policy.pdf"
+      },
+      {
+        "title": "Loan against property",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "For IDBI’s loan against property, submit the mortgage application with employment, income and property records. Ask for the valuation and amount the property can secure.",
+        "url": "https://www.idbi.bank.in/loan-against-property.aspx"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Choose Banking Complaints for general issues. IDBI lists a separate credit-card grievance route, so use the channel matching the affected product.",
+        "url": "https://www.idbi.bank.in/banking-complaints-I.aspx"
+      }
+    ]
+  },
+  {
+    "name": "Bandhan Bank",
+    "alias": "Bandhan",
+    "group": "Private",
+    "domain": "bandhan.bank.in",
+    "rates": "https://bandhan.bank.in/fixed-deposit",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "For Bandhan’s Neo+ Digital Savings Account, select the video KYC option. Use the bank’s domestic individual checklist to prepare identity and address evidence.",
+        "url": "https://bandhan.bank.in/personal/savings-accounts"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Bandhan’s term-deposit terms distinguish callable deposits, which allow early closure or partial withdrawal, from restricted products. For an RD, maturity assumes the instalments are paid.",
+        "url": "https://bandhan.bank.in/sites/default/files/2026-10/Term-Deposit-MITC-English-23102026.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Bandhan offers different housing loan routes, including one for customers without formal income proof. Select the relevant product and discuss alternative assessment before applying.",
+        "url": "https://www.bandhan.bank.in/personal/home-loan"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Send a written complaint or the customer complaint form to the branch head or another branch officer. Ask for acknowledgement before escalating to the grievance team.",
+        "url": "https://www.bandhan.bank.in/sites/default/files/2025-07/Customer-Policies-03072025.pdf"
+      }
+    ]
+  },
+  {
+    "name": "CSB Bank",
+    "alias": "CSB",
+    "group": "Private",
+    "domain": "csb.bank.in",
+    "rates": "https://csb.bank.in/interest-rates",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "CSB’s resident individual checklist asks for a valid identity/address document and PAN or Form 60 where applicable. Use the checklist for savings, current or term-deposit onboarding and re-KYC.",
+        "url": "https://www.csb.bank.in/pdf/Kyc-checklist.pdf"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Use CSB’s deposit policy to check when a premature withdrawal penalty applies to the particular deposit. Request the payable amount before authorising closure.",
+        "url": "https://www.csb.bank.in/pdf/Deposit_Policy-2024.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "CSB lists salaried applicants and both professional and non-professional self-employed applicants. Use the matching income checklist when completing the housing application.",
+        "url": "https://www.csb.bank.in/housing-loan"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Start with CSB’s complaints redressal page. Preserve the initial case number and use the published escalation details for a pending issue.",
+        "url": "https://csb.bank.in/complaints-redressal"
+      }
+    ]
+  },
+  {
+    "name": "City Union Bank",
+    "alias": "CUB",
+    "group": "Private",
+    "domain": "cityunionbank.bank.in",
+    "rates": "https://cityunionbank.bank.in/deposit-interest-rate",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "CUB Easy offers a video KYC savings application. Choose the new-account registration path on the site to start the video onboarding journey.",
+        "url": "https://www.cityunionbank.bank.in/cub-easy"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Record a maturity instruction when placing the City Union Bank deposit. Choose payment on maturity or specify the term for renewal.",
+        "url": "https://cityunionbank.bank.in/filemanager/Apr26/BankDepositPolicy.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Use City Union Bank’s housing document list to identify acceptable identity evidence and the other proofs required for your application.",
+        "url": "https://cityunionbank.bank.in/assets/frontend/pdf/HOUSING_LOAN.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "After an unsatisfactory Level 1 reply, contact the Grievance Redressal Cell. The bank also publishes contact channels for its nodal officers.",
+        "url": "https://cityunionbank.bank.in/grievance-redressal"
+      }
+    ]
+  },
+  {
+    "name": "DCB Bank",
+    "alias": "DCB",
+    "group": "Private",
+    "domain": "dcb.bank.in",
+    "rates": "https://www.dcb.bank.in/rates/fixed-deposit-interest-rate",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Use DCB’s savings account comparison to select a variant. Check its monthly or quarterly balance test and any separate cashback requirements before preparing the listed documents.",
+        "url": "https://www.dcb.bank.in/personal/accounts/savings-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "DCB’s deposit policy treats overdue renewal separately from early withdrawal. Confirm the effective renewal date and rate before signing a late instruction.",
+        "url": "https://www.dcb.bank.in/api/dcb/assets/2024-09/Policy-on-Bank-Deposits.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Use DCB’s Home Loan Application Form. Complete the borrower declarations and check the supporting papers against the information stated before signing.",
+        "url": "https://www.dcb.bank.in/api/dcb/assets/2025-09/Home-Loan-Application-Form-Oct-25.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Register through a supported channel, including authenticated internet banking. DCB’s policy gives the next level for an unresolved first response.",
+        "url": "https://www.dcb.bank.in/api/dcb/assets/2026-10/Anex-5-CNB-Policy-on-Grievance-Redressal-Mechanism-Ver-3.6-English.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Dhanlaxmi Bank",
+    "alias": "Dhanlaxmi",
+    "group": "Private",
+    "domain": "dhan.bank.in",
+    "rates": "https://www.dhan.bank.in/interest-rates/",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "In the Personal Download Center select the Account Opening Form and applicable KYC form. Complete the mandatory fields. Self-help groups have a separate form.",
+        "url": "https://www.dhan.bank.in/download-center-personal/"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "In Dhanlaxmi digital banking select auto-renewal when creating the FD if required. The deposit menu also allows a premature withdrawal request and changes to payout instructions.",
+        "url": "https://www.dhan.bank.in/rib-mb-faq/"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Dhanlaxmi considers income, obligations, dependants, work continuity and property value. Prepare a completed application and evidence supporting the declared income.",
+        "url": "https://www.dhan.bank.in/pdf/hl-procedure.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use Customer Care or Lodge a Complaint on the website at Level 1. The bank’s flowchart identifies the Nodal Officer as the next escalation level.",
+        "url": "https://www.dhan.bank.in/pdf/Flowchart-Grievance-Redressal.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Jammu & Kashmir Bank",
+    "alias": "J&K Bank",
+    "group": "Private",
+    "domain": "jkb.bank.in",
+    "rates": "https://jkb.bank.in/interest-rates",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Review the General Savings Account eligibility on J&K Bank’s site and prepare an officially valid KYC document. Check the separate student variant if applying as a student.",
+        "url": "https://www.jkb.bank.in/general-savings-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "For J&K Bank, give the maturity transfer instruction at account opening. Before an early renewal, ask how the new term affects the amount paid.",
+        "url": "https://jkb.bank.in/sites/default/files/2025-04/Comprehensive-Deposit-Policy.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "J&K Bank’s form distinguishes borrower, co-borrower and guarantor information. Prepare income evidence and use the property checklist for the specific purchase.",
+        "url": "https://jkb.bank.in/sites/default/files/2025-04/HOUSING%20LOAN%20form.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Raise the complaint with the branch, then approach the responsible Zonal Head or Nodal Officer if the reply is unsatisfactory.",
+        "url": "https://www.jkb.bank.in/sites/default/files/2025-04/Customer-Service-Policy-2022-updated-09-07-2024.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Karnataka Bank",
+    "alias": "Karnataka",
+    "group": "Private",
+    "domain": "karnatakabank.bank.in",
+    "guides": [
+      {
+        "title": "KBL WISE senior citizen savings",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Karnataka Bank’s KBL WISE is a savings product for senior citizens. Ask for the WISE account details when reviewing eligibility, benefits and the applicable schedule of charges.",
+        "url": "https://nsearchives.nseindia.com/corporate/KTKBANK_14062024181325_SignedPressRelease.pdf"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Check the renewal instruction printed on the Karnataka Bank deposit receipt. Specify how principal and interest should be paid at maturity and ask for confirmation of any change.",
+        "url": "https://karnatakabank.com/sites/default/files/2024-02/policy-on-deposits---2023-24_0.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Karnataka Bank identifies KBL Apna Ghar as its housing loan product. Ask the lender for its current borrower and property checklist and a dated offer for the particular purchase.",
+        "url": "https://karnatakabank.com/sites/default/files/corportate_announcement/ppd_0.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use Karnataka Bank’s complaint-handling procedure to identify the first contact and the escalation level. Retain the dated complaint and response.",
+        "url": "https://karnatakabank.com/sites/default/files/2024-02/standard-operating-proocedure-for-handling-customer.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Karur Vysya Bank",
+    "alias": "KVB",
+    "group": "Private",
+    "domain": "kvb.bank.in",
+    "rates": "https://www.kvb.bank.in/personal/deposits/fixed-deposits/",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Download the appropriate KVB form for the account and holder type. Complete it and present it with the supporting documents at a KVB branch.",
+        "url": "https://www.kvb.bank.in/customer-service/download-forms/"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "KVB’s deposit policy describes automatic renewal when a retail term deposit has no disposal instruction. Record a different payout choice before maturity if needed.",
+        "url": "https://www.kvb.bank.in/docs/policy-on-deposits.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "For KVB Happy Home Loans, review the resident individual or HUF eligibility and the purpose of purchase. Self-employed applicants should prepare their recent tax returns or income statements.",
+        "url": "https://www.kvb.bank.in/personal/loans/home-loans/happy-home-loans/"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Quote the first-level reference to the divisional Nodal Officer or Customer Grievance Manager if the original answer is unsatisfactory.",
+        "url": "https://www.kvb.bank.in/feedback-form-escalation/"
+      }
+    ]
+  },
+  {
+    "name": "Nainital Bank",
+    "alias": "Nainital",
+    "group": "Private",
+    "domain": "nainitalbank.bank.in",
+    "rates": "https://nainitalbank.bank.in/en/pages/interest-rate",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Select the individual or non-individual SB/CA/RD application in Nainital Bank’s forms centre. It also lists separate KYC update and nomination forms.",
+        "url": "https://nainitalbank.bank.in/en/pages/application-forms"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "For a joint Nainital Bank deposit, check the survivor mandate. Access on maturity and authority to withdraw early can require different instructions.",
+        "url": "https://www.nainitalbank.bank.in/pdf/Policy%20on%20Bank%20Deposit_72022025.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Nainital Bank’s Apna Aashiyana form records both net take-home pay and other income. Include applicable co-borrowers and their photographs in the application.",
+        "url": "https://www.nainitalbank.bank.in/pdf/Apna-Ashiana.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Contact the Customer Complaint Redressal Cell through Nainital Bank’s grievance process. Include the branch, previous contact and remedy requested.",
+        "url": "https://www.nainitalbank.bank.in/en/customer-complaint-redressal-cell"
+      }
+    ]
+  },
+  {
+    "name": "RBL Bank",
+    "alias": "RBL",
+    "group": "Private",
+    "domain": "rbl.bank.in",
+    "rates": "https://www.rbl.bank.in/interest-rates?tab=fixed-deposit",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Choose an RBL savings variant and complete the full verification requested for the digital account. An incomplete KYC account has transaction and balance restrictions.",
+        "url": "https://www.rbl.bank.in/personal-banking/accounts/savings-accounts"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "RBL’s terms allow the bank to renew a matured deposit at prevailing rates in the absence of a written disposal instruction. Record your choice in advance.",
+        "url": "https://webassets.rbl.bank.in/document/Footer%20-%20Most%20Important%20Terms%20and%20Conditions/most-important-tnc.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "RBL assesses the property value and applicant income. Submit the complete housing application and keep the acknowledgement so you can track the decision.",
+        "url": "https://www.rbl.bank.in/personal-banking/loans/housing-loan"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use Level 1 in RBL’s grievance flowchart. Keep the case number and escalate an unresolved matter through the subsequent officer levels.",
+        "url": "https://www.rbl.bank.in/grievance-mechanism-flowchart"
+      }
+    ]
+  },
+  {
+    "name": "South Indian Bank",
+    "alias": "SIB",
+    "group": "Private",
+    "domain": "southindianbank.bank.in",
+    "rates": "https://www.southindianbank.bank.in/interestrates/interestrates.aspx",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "South Indian Bank’s savings catalogue includes a VKYC application. Select the relevant scheme, submit the documents and complete the video interaction.",
+        "url": "https://www.southindianbank.bank.in/personal/accounts-and-deposits/savings-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "South Indian Bank’s deposit rules cover maturity and renewal of term deposits. Verify the renewal instruction and tenure on the deposit advice.",
+        "url": "https://www.southindianbank.bank.in/other-links/disclosure/rules-of-business-sb-accounts"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "South Indian Bank asks for income and net worth of borrowers and co-applicants plus property evidence. Its NRI route includes employment, permit and passport details.",
+        "url": "https://www.southindianbank.bank.in/sibcampaigns/"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Open Complaint Registration and choose the stage corresponding to your previous complaint. Keep the reference from the initial stage.",
+        "url": "https://www.southindianbank.bank.in/help-desk/complaint-registration"
+      }
+    ]
+  },
+  {
+    "name": "Tamilnad Mercantile Bank",
+    "alias": "TMB",
+    "group": "Private",
+    "domain": "tmb.bank.in",
+    "rates": "https://tmb.bank.in/personal/deposits/tmb-basic-fixed-deposit-account",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "For a resident individual, complete TMB’s savings application, including the branch, holder information and requested digital services. Follow its payee instructions if funding by cheque.",
+        "url": "https://tmb.bank.in/forms/Final_SAVINGS_ACCOUNT_FORM_6_Pages.pdf"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "TMB links partial withdrawal of eligible retail deposits to the operative account. Verify the revised principal, rate and maturity date after a renewal.",
+        "url": "https://www.tmb.bank.in/doc/92439148-f84d-47ad-8469-5c8c89baacca.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "TMB’s home loan covers buying, extending or improving a home. Resident applicants must meet the bank’s income and credit assessment for the requested purpose.",
+        "url": "https://www.tmb.bank.in/personal/loans/tmb-home-loan"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "For an unresolved TMB grievance, refer to the regional nodal officer or Customer Service Cell listed on its escalation page.",
+        "url": "https://tmb.bank.in/complaints-grievances"
+      }
+    ]
+  },
+  {
+    "name": "AU Small Finance Bank",
+    "alias": "AU Bank",
+    "group": "Small finance",
+    "domain": "au.bank.in",
+    "rates": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Open the AU digital savings application and compare the selected variant’s requirements. Prepare government-issued KYC documents and use the assisted process if verification needs help.",
+        "url": "https://www.au.bank.in/personal-banking/savings-account/digital-savings-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "AU’s terms describe renewal for a similar period at the then-applicable rate when maturity instructions are absent. Record the desired payout if you need the funds.",
+        "url": "https://www.au.bank.in/terms-and-conditions/terms-and-conditions-mitc-doc.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "AU reviews the borrower and co-borrower profiles, existing obligations and the property. Submit identity, address, financial and property documents with the application.",
+        "url": "https://www.au.bank.in/loans-faq"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Lodge the issue at a branch, through Contact Us, or using AU’s internet or mobile banking channel. Keep its reference before proceeding to escalation.",
+        "url": "https://www.au.bank.in/support/contact-us/raise-complaint"
+      }
+    ]
+  },
+  {
+    "name": "Ujjivan Small Finance Bank",
+    "alias": "Ujjivan",
+    "group": "Small finance",
+    "domain": "ujjivansfb.bank.in",
+    "rates": "https://www.ujjivansfb.bank.in/personal/deposits/latest-fixed-deposit-interest-rates",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Ujjivan’s digital savings application is for eligible Indian residents. Select the balance option that fits your account and complete the online onboarding steps.",
+        "url": "https://www.ujjivansfb.bank.in/campaigns/apply-online/digital-savings-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "For an Ujjivan digital FD, review the early closure waiting period and maturity instruction in its digital deposit terms before placing funds.",
+        "url": "https://www.ujjivansfb.bank.in/assets/Digital_Fixed_Deposits_Additional_TC_Clean_V4_0_20_03_2026_d02cbe6867.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Ujjivan’s housing checklist includes title-chain or revenue records and a cost estimate for self-construction or improvements. Add guarantor documents if applicable.",
+        "url": "https://www.ujjivansfb.bank.in/sites/default/files/2024-03/housing-laf-v1fy21.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Approach the customer-care representative at a branch. Ujjivan’s grievance matrix identifies whom to contact next for unresolved complaints.",
+        "url": "https://www.ujjivansfb.bank.in/sites/default/files/2025-12/Grievance-Redressal-Mechanism-Website-23122025.pdf"
+      }
+    ]
+  },
+  {
+    "name": "Equitas Small Finance Bank",
+    "alias": "Equitas",
+    "group": "Small finance",
+    "domain": "equitas.bank.in",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Equitas uses its deposit policy to define eligible savings applicants and the due diligence needed at opening. For a business entity, check its separate current-account eligibility.",
+        "url": "https://www.equitasbank.com/strapi-dev/uploads/Comprehensive_Deposit_Policy_V1_7_f705d84ded.pdf"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Check Equitas’s fixed deposit terms before requesting early payment. A premature closure can change the interest due compared with the original maturity figure.",
+        "url": "https://equitas.bank.in/strapi-dev/uploads/General_Terms_and_Conditions_Oct2024_c45c8b6783_1_1_f9e10d0e86.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Review Equitas’s housing loan agreement before signing. It includes ongoing borrower obligations such as furnishing income or wealth information when requested.",
+        "url": "https://equitas.bank.in/strapi-dev/uploads/Housing_Loan_Agreement_22_01_2024_d53a800d4e_82b2e5f6c7.pdf"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use Equitas’s online complaint mechanism and keep the acknowledgement. Refer an unresolved complaint to the nodal officer identified in the bank’s booklet.",
+        "url": "https://equitas.bank.in/strapi-dev/uploads/Liability_Booklet_5_c0c7c1c671.pdf"
+      }
+    ]
+  },
+  {
+    "name": "HSBC India",
+    "alias": "HSBC",
+    "group": "Foreign",
+    "domain": "hsbc.bank.in",
+    "rates": "https://www.hsbc.bank.in/accounts/products/fixed-deposits/",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Use the HSBC India app to start an eligible savings application. Check the product page for identity/address documents, balance eligibility and operating instructions for your holding pattern.",
+        "url": "https://www.hsbc.bank.in/accounts/products/savings/"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "HSBC asks for changes to fixed deposit maturity instructions at least one business day before maturity. Give the disposal instruction using an accepted channel.",
+        "url": "https://www.hsbc.bank.in/accounts/terms/"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "HSBC India’s home loan page explains identity, address and financial evidence and its property insurance requirement. Check the beneficiary wording before arranging the policy.",
+        "url": "https://www.hsbc.bank.in/home-loans/"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Choose the relevant banking service under HSBC India’s Feedback and Complaints page. Use its escalation details for that product if the response is inadequate.",
+        "url": "https://www.hsbc.bank.in/help/feedback-and-complaints/"
+      }
+    ]
+  },
+  {
+    "name": "Standard Chartered India",
+    "alias": "Standard Chartered",
+    "group": "Foreign",
+    "domain": "sc.bank.in",
+    "rates": "https://www.sc.bank.in/deposits/interest-rates/",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Use Standard Chartered India’s Savings Account Application help page to choose an account and its application route. Check the eligibility for the selected variant before submitting.",
+        "url": "https://www.sc.bank.in/help/accounts/application/"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Standard Chartered allows maturity instructions at the time of placement. Specify closure or renewal and the further term, and retain the confirmation.",
+        "url": "https://www.sc.bank.in/important-information/model-policy-on-deposits/"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "Start with Standard Chartered India’s home loan application and self-attested photograph. Follow the lender’s document checklist for your employment and borrowing circumstances.",
+        "url": "https://www.sc.bank.in/help/faqs-loans/"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Follow Standard Chartered India’s complaint-handling flowchart from customer care through subsequent escalation levels. Quote the earlier reference with each submission.",
+        "url": "https://av.sc.bank.in/content/docs/in-complaint-handling-flow-chart.pdf"
+      }
+    ]
+  },
+  {
+    "name": "DBS Bank India",
+    "alias": "DBS",
+    "group": "Foreign",
+    "domain": "dbs.bank.in",
+    "rates": "https://www.dbs.bank.in/in/treasures/common/interest-rates.page",
+    "guides": [
+      {
+        "title": "Opening a savings account",
+        "category": "Accounts & KYC",
+        "terms": "savings opening application new account documents identity eligibility video kyc",
+        "body": "Choose the DBS digibank digital savings product. Review the account eligibility and debit card offered for that variant, then start the digital account-opening journey.",
+        "url": "https://www.dbs.bank.in/digibank/in/banking/account/digital-savings-account"
+      },
+      {
+        "title": "Fixed deposits and maturity",
+        "category": "Deposits & savings",
+        "terms": "fixed fd term deposit maturity renewal premature withdrawal interest",
+        "body": "Check the DBS electronic banking terms for the payout account and the treatment of interest. Provide alternative instructions before maturity when required.",
+        "url": "https://www.dbs.bank.in/documents/1055266/404222455/Electronic-Banking-Services-Terms-and-Conditions.pdf"
+      },
+      {
+        "title": "Housing loan application",
+        "category": "Loans & credit",
+        "terms": "home housing mortgage loan property eligibility documents",
+        "body": "DBS assesses income alongside fixed expenses to estimate repayment capacity. Use its home loan document list to prepare the application and supporting financial records.",
+        "url": "https://www.dbs.bank.in/in/treasures/loans/home-loans/documents-required-for-home-loan"
+      },
+      {
+        "title": "Raise and escalate a complaint",
+        "category": "Service & disputes",
+        "terms": "complaint grievance customer care support escalation nodal officer complaint tracking",
+        "body": "Use DBS India’s personal-banking complaint redressal page. Retain the reference and follow its escalation stages for an unresolved service issue.",
+        "url": "https://www.dbs.bank.in/in/treasures/common/redressal-of-complaints-and-grievances.page"
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c0f0d"><title>FinPath AI Â· Banking workspace</title><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><script defer src="/ui.js"></script></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<aside id="sidebar"><a class="brand" href="#dashboard"><img src="/mark.svg" alt=""><span>FinPath<span class="ai">AI</span></span></a>
+<button class="primary new-chat" data-new><i data-icon="plus"></i> New chat</button>
+<div class="rail-label">WORKSPACE</div><nav id="nav"></nav>
+<div class="rail-rule"></div><div class="rail-label">RECENT CHATS</div><div id="recent"></div>
+<div class="rail-bottom"><span class="status-dot"></span><div><strong>Knowledge base</strong><small id="kb-status">Loading libraryâ€¦</small></div></div></aside>
+<button class="scrim" id="scrim" aria-label="Close navigation"></button>
+<div class="shell"><header><div class="crumb"><button class="mini mobile" id="menu" aria-label="Toggle navigation" aria-expanded="false"><i data-icon="menu"></i></button><i data-icon="panel"></i><span>Workspace</span><b>/</b><strong id="crumb">Dashboard</strong></div><button class="search-trigger" data-search><i data-icon="search"></i><span>Search workspace</span><kbd>Ctrl K</kbd></button></header>
+<main id="main" tabindex="-1"><p class="muted">Loading your workspaceâ€¦</p></main></div>
+<dialog id="finder"><div class="find-head"><i data-icon="search"></i><input id="find-input" aria-label="Search workspace" placeholder="Search banks, guides and chatsâ€¦"><button class="mini" id="close-find" aria-label="Close search">Esc</button></div><div id="find-results"></div></dialog>
+<dialog id="chat-settings"><form id="settings-form"><h2>Conversation settings</h2><label>Chat title<input id="chat-title" maxlength="100" required></label><label class="check"><input id="archive-chat" type="checkbox"> Archive this chat</label><p class="muted">Archived chats are available in Chat history.</p><div class="detail-actions"><button type="button" class="secondary" id="cancel-settings">Cancel</button><button class="primary">Save changes</button></div></form></dialog>
+<div id="notice" role="status" aria-live="polite"></div></body></html>
